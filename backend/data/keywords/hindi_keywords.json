@@ -1,0 +1,952 @@
+{
+    "language": "hindi",
+    "languageCode": "hin",
+    "script": "devanagari",
+    "region": "India",
+    "version": "1.0",
+    "lastUpdated": "2025-12-12",
+    "totalKeywords": 212,
+    "profanity": [
+        {
+            "word": "बेवकूफ",
+            "romanization": "bevakoof",
+            "severity": 4,
+            "translation": "stupid/fool"
+        },
+        {
+            "word": "मूर्ख",
+            "romanization": "murkh",
+            "severity": 4,
+            "translation": "idiot"
+        },
+        {
+            "word": "गधा",
+            "romanization": "gadha",
+            "severity": 4,
+            "translation": "donkey/stupid"
+        },
+        {
+            "word": "चुप",
+            "romanization": "chup",
+            "severity": 3,
+            "translation": "shut up"
+        },
+        {
+            "word": "चुप रह",
+            "romanization": "chup rah",
+            "severity": 4,
+            "translation": "shut up"
+        },
+        {
+            "word": "पागल",
+            "romanization": "pagal",
+            "severity": 4,
+            "translation": "crazy/mad"
+        },
+        {
+            "word": "कमीना",
+            "romanization": "kameena",
+            "severity": 6,
+            "translation": "scoundrel"
+        },
+        {
+            "word": "हरामी",
+            "romanization": "harami",
+            "severity": 7,
+            "translation": "bastard"
+        },
+        {
+            "word": "कुत्ता",
+            "romanization": "kutta",
+            "severity": 6,
+            "translation": "dog (insult)"
+        },
+        {
+            "word": "कुतिया",
+            "romanization": "kutiya",
+            "severity": 7,
+            "translation": "bitch"
+        },
+        {
+            "word": "साला",
+            "romanization": "saala",
+            "severity": 6,
+            "translation": "brother-in-law (insult)"
+        },
+        {
+            "word": "साली",
+            "romanization": "saali",
+            "severity": 6,
+            "translation": "sister-in-law (insult)"
+        },
+        {
+            "word": "नल्ला",
+            "romanization": "nalla",
+            "severity": 5,
+            "translation": "useless"
+        },
+        {
+            "word": "फालतू",
+            "romanization": "faltu",
+            "severity": 4,
+            "translation": "useless/waste"
+        },
+        {
+            "word": "बकवास",
+            "romanization": "bakwas",
+            "severity": 4,
+            "translation": "nonsense"
+        },
+        {
+            "word": "घटिया",
+            "romanization": "ghatiya",
+            "severity": 5,
+            "translation": "cheap/low quality"
+        },
+        {
+            "word": "गंदा",
+            "romanization": "ganda",
+            "severity": 4,
+            "translation": "dirty/filthy"
+        },
+        {
+            "word": "भड़वा",
+            "romanization": "bhadwa",
+            "severity": 8,
+            "translation": "pimp (vulgar)"
+        },
+        {
+            "word": "रंडी",
+            "romanization": "randi",
+            "severity": 9,
+            "translation": "prostitute (vulgar)"
+        },
+        {
+            "word": "लौड़ा",
+            "romanization": "lauda",
+            "severity": 8,
+            "translation": "penis (vulgar)"
+        },
+        {
+            "word": "गांड",
+            "romanization": "gaand",
+            "severity": 8,
+            "translation": "ass (vulgar)"
+        },
+        {
+            "word": "मादरचोद",
+            "romanization": "madarchod",
+            "severity": 10,
+            "translation": "motherfucker"
+        },
+        {
+            "word": "भेनचोद",
+            "romanization": "bhenchod",
+            "severity": 10,
+            "translation": "sisterfucker"
+        },
+        {
+            "word": "चूतिया",
+            "romanization": "chutiya",
+            "severity": 8,
+            "translation": "idiot (vulgar)"
+        },
+        {
+            "word": "लंड",
+            "romanization": "land",
+            "severity": 8,
+            "translation": "penis (vulgar)"
+        },
+        {
+            "word": "झांट",
+            "romanization": "jhaat",
+            "severity": 7,
+            "translation": "pubic hair (insult)"
+        },
+        {
+            "word": "बोसडी",
+            "romanization": "bosdi",
+            "severity": 9,
+            "translation": "vulgar insult"
+        },
+        {
+            "word": "चोद",
+            "romanization": "chod",
+            "severity": 9,
+            "translation": "fuck"
+        },
+        {
+            "word": "हरामजादा",
+            "romanization": "haramzada",
+            "severity": 8,
+            "translation": "illegitimate"
+        },
+        {
+            "word": "कमीनी",
+            "romanization": "kameeni",
+            "severity": 6,
+            "translation": "mean woman"
+        },
+        {
+            "word": "निकम्मा",
+            "romanization": "nikamma",
+            "severity": 5,
+            "translation": "worthless"
+        },
+        {
+            "word": "बदतमीज",
+            "romanization": "badtameez",
+            "severity": 5,
+            "translation": "rude/ill-mannered"
+        },
+        {
+            "word": "गंदी",
+            "romanization": "gandi",
+            "severity": 5,
+            "translation": "dirty (feminine)"
+        },
+        {
+            "word": "भोसड़ी",
+            "romanization": "bhosdi",
+            "severity": 9,
+            "translation": "vulgar insult"
+        },
+        {
+            "word": "रांड",
+            "romanization": "raand",
+            "severity": 9,
+            "translation": "prostitute"
+        },
+        {
+            "word": "कुत्ते",
+            "romanization": "kutte",
+            "severity": 6,
+            "translation": "dogs (insult)"
+        },
+        {
+            "word": "सुअर",
+            "romanization": "suar",
+            "severity": 6,
+            "translation": "pig"
+        },
+        {
+            "word": "जाहिल",
+            "romanization": "jahil",
+            "severity": 5,
+            "translation": "ignorant"
+        },
+        {
+            "word": "नीच",
+            "romanization": "neech",
+            "severity": 6,
+            "translation": "lowly/mean"
+        },
+        {
+            "word": "कंजर",
+            "romanization": "kanjar",
+            "severity": 7,
+            "translation": "scoundrel"
+        },
+        {
+            "word": "छिनाल",
+            "romanization": "chhinal",
+            "severity": 8,
+            "translation": "promiscuous woman"
+        },
+        {
+            "word": "गद्दार",
+            "romanization": "gaddaar",
+            "severity": 6,
+            "translation": "traitor"
+        },
+        {
+            "word": "धोखेबाज",
+            "romanization": "dhokebaaz",
+            "severity": 6,
+            "translation": "cheater"
+        },
+        {
+            "word": "झूठा",
+            "romanization": "jhootha",
+            "severity": 4,
+            "translation": "liar"
+        },
+        {
+            "word": "बदमाश",
+            "romanization": "badmaash",
+            "severity": 5,
+            "translation": "rogue/scoundrel"
+        },
+        {
+            "word": "गुंडा",
+            "romanization": "gunda",
+            "severity": 6,
+            "translation": "thug/hooligan"
+        },
+        {
+            "word": "लफंगा",
+            "romanization": "lafanga",
+            "severity": 5,
+            "translation": "rascal"
+        },
+        {
+            "word": "आवारा",
+            "romanization": "aawara",
+            "severity": 4,
+            "translation": "vagabond"
+        },
+        {
+            "word": "कमजोर",
+            "romanization": "kamzor",
+            "severity": 3,
+            "translation": "weak"
+        },
+        {
+            "word": "डरपोक",
+            "romanization": "darpok",
+            "severity": 4,
+            "translation": "coward"
+        }
+    ],
+    "threats": [
+        {
+            "pattern": "मार डालूंगा",
+            "romanization": "maar daalunga",
+            "severity": 10,
+            "translation": "I will kill you"
+        },
+        {
+            "pattern": "मार दूंगा",
+            "romanization": "maar dunga",
+            "severity": 10,
+            "translation": "I will beat you"
+        },
+        {
+            "pattern": "पीट दूंगा",
+            "romanization": "peet dunga",
+            "severity": 9,
+            "translation": "I will thrash you"
+        },
+        {
+            "pattern": "तोड़ दूंगा",
+            "romanization": "tod dunga",
+            "severity": 9,
+            "translation": "I will break you"
+        },
+        {
+            "pattern": "खत्म कर दूंगा",
+            "romanization": "khatam kar dunga",
+            "severity": 10,
+            "translation": "I will finish you"
+        },
+        {
+            "pattern": "बर्बाद कर दूंगा",
+            "romanization": "barbaad kar dunga",
+            "severity": 9,
+            "translation": "I will ruin you"
+        },
+        {
+            "pattern": "देख लूंगा",
+            "romanization": "dekh lunga",
+            "severity": 7,
+            "translation": "I will see you (threat)"
+        },
+        {
+            "pattern": "तुझे नहीं छोड़ूंगा",
+            "romanization": "tujhe nahi chhodunga",
+            "severity": 8,
+            "translation": "I won't spare you"
+        },
+        {
+            "pattern": "बाद में देखूंगा",
+            "romanization": "baad mein dekhunga",
+            "severity": 7,
+            "translation": "I'll see you later (threat)"
+        },
+        {
+            "pattern": "मजा चखाऊंगा",
+            "romanization": "maza chakhaaunga",
+            "severity": 8,
+            "translation": "I'll make you suffer"
+        },
+        {
+            "pattern": "सबक सिखाऊंगा",
+            "romanization": "sabak sikhaaunga",
+            "severity": 7,
+            "translation": "I'll teach you a lesson"
+        },
+        {
+            "pattern": "तेरी खैर नहीं",
+            "romanization": "teri khair nahi",
+            "severity": 8,
+            "translation": "You're in trouble"
+        },
+        {
+            "pattern": "अच्छा नहीं होगा",
+            "romanization": "accha nahi hoga",
+            "severity": 7,
+            "translation": "It won't be good"
+        },
+        {
+            "pattern": "पछताओगे",
+            "romanization": "pachhtaoge",
+            "severity": 6,
+            "translation": "You'll regret it"
+        },
+        {
+            "pattern": "बुरा होगा",
+            "romanization": "bura hoga",
+            "severity": 7,
+            "translation": "It will be bad"
+        },
+        {
+            "pattern": "तुम्हें दिखा दूंगा",
+            "romanization": "tumhe dikha dunga",
+            "severity": 7,
+            "translation": "I'll show you"
+        },
+        {
+            "pattern": "सबके सामने",
+            "romanization": "sabke saamne",
+            "severity": 6,
+            "translation": "in front of everyone"
+        },
+        {
+            "pattern": "बेइज्जत करूंगा",
+            "romanization": "beizzat karunga",
+            "severity": 8,
+            "translation": "I'll humiliate you"
+        },
+        {
+            "pattern": "शर्मिंदा करूंगा",
+            "romanization": "sharminda karunga",
+            "severity": 7,
+            "translation": "I'll embarrass you"
+        },
+        {
+            "pattern": "नुकसान पहुंचाऊंगा",
+            "romanization": "nuksan pahunchaaunga",
+            "severity": 8,
+            "translation": "I'll harm you"
+        },
+        {
+            "pattern": "मरवा दूंगा",
+            "romanization": "marwa dunga",
+            "severity": 10,
+            "translation": "I'll get you killed"
+        },
+        {
+            "pattern": "जान से मार दूंगा",
+            "romanization": "jaan se maar dunga",
+            "severity": 10,
+            "translation": "I'll kill you"
+        },
+        {
+            "pattern": "हड्डी तोड़ दूंगा",
+            "romanization": "haddi tod dunga",
+            "severity": 9,
+            "translation": "I'll break your bones"
+        },
+        {
+            "pattern": "घर में घुसकर",
+            "romanization": "ghar mein ghuskar",
+            "severity": 9,
+            "translation": "entering your home (threat)"
+        },
+        {
+            "pattern": "परिवार को",
+            "romanization": "parivaar ko",
+            "severity": 9,
+            "translation": "to your family (threat context)"
+        }
+    ],
+    "harassment": [
+        {
+            "pattern": "कोई पसंद नहीं करता",
+            "romanization": "koi pasand nahi karta",
+            "severity": 7,
+            "translation": "nobody likes you"
+        },
+        {
+            "pattern": "सब नफरत करते हैं",
+            "romanization": "sab nafrat karte hain",
+            "severity": 8,
+            "translation": "everyone hates you"
+        },
+        {
+            "pattern": "तुम बदसूरत हो",
+            "romanization": "tum badsurat ho",
+            "severity": 6,
+            "translation": "you are ugly"
+        },
+        {
+            "pattern": "मोटा",
+            "romanization": "mota",
+            "severity": 5,
+            "translation": "fat"
+        },
+        {
+            "pattern": "मोटी",
+            "romanization": "moti",
+            "severity": 5,
+            "translation": "fat (feminine)"
+        },
+        {
+            "pattern": "काला",
+            "romanization": "kaala",
+            "severity": 7,
+            "translation": "black/dark (colorism)"
+        },
+        {
+            "pattern": "काली",
+            "romanization": "kaali",
+            "severity": 7,
+            "translation": "black/dark (colorism, feminine)"
+        },
+        {
+            "pattern": "गोरा बनने की कोशिश",
+            "romanization": "gora banne ki koshish",
+            "severity": 6,
+            "translation": "trying to be fair (colorism)"
+        },
+        {
+            "pattern": "तुम्हारे साथ कोई नहीं",
+            "romanization": "tumhare saath koi nahi",
+            "severity": 7,
+            "translation": "nobody is with you"
+        },
+        {
+            "pattern": "अकेले रहो",
+            "romanization": "akele raho",
+            "severity": 6,
+            "translation": "stay alone"
+        },
+        {
+            "pattern": "दोस्त नहीं बनाऊंगा",
+            "romanization": "dost nahi banaunga",
+            "severity": 6,
+            "translation": "won't be friends"
+        },
+        {
+            "pattern": "तुम्हें बुलाया नहीं",
+            "romanization": "tumhe bulaya nahi",
+            "severity": 5,
+            "translation": "didn't invite you"
+        },
+        {
+            "pattern": "यहाँ मत आओ",
+            "romanization": "yahan mat aao",
+            "severity": 5,
+            "translation": "don't come here"
+        },
+        {
+            "pattern": "हमारे साथ मत बैठो",
+            "romanization": "hamare saath mat baitho",
+            "severity": 6,
+            "translation": "don't sit with us"
+        },
+        {
+            "pattern": "तुम फिट नहीं हो",
+            "romanization": "tum fit nahi ho",
+            "severity": 5,
+            "translation": "you don't fit in"
+        },
+        {
+            "pattern": "गरीब",
+            "romanization": "gareeb",
+            "severity": 6,
+            "translation": "poor (insult)"
+        },
+        {
+            "pattern": "सस्ते कपड़े",
+            "romanization": "saste kapde",
+            "severity": 5,
+            "translation": "cheap clothes"
+        },
+        {
+            "pattern": "तुम्हारी औकात",
+            "romanization": "tumhari aukaat",
+            "severity": 7,
+            "translation": "your status/worth (insult)"
+        },
+        {
+            "pattern": "नीची जाति",
+            "romanization": "nechi jaati",
+            "severity": 10,
+            "translation": "lower caste (discrimination)"
+        },
+        {
+            "pattern": "अछूत",
+            "romanization": "achhoot",
+            "severity": 10,
+            "translation": "untouchable (caste slur)"
+        },
+        {
+            "pattern": "चमार",
+            "romanization": "chamaar",
+            "severity": 10,
+            "translation": "caste slur"
+        },
+        {
+            "pattern": "भंगी",
+            "romanization": "bhangi",
+            "severity": 10,
+            "translation": "caste slur"
+        },
+        {
+            "pattern": "शूद्र",
+            "romanization": "shudra",
+            "severity": 9,
+            "translation": "lower caste (discrimination)"
+        },
+        {
+            "pattern": "दलित",
+            "romanization": "dalit",
+            "severity": 8,
+            "translation": "dalit (context-dependent)"
+        },
+        {
+            "pattern": "जाति",
+            "romanization": "jaati",
+            "severity": 6,
+            "translation": "caste (context-dependent)"
+        },
+        {
+            "pattern": "तुम्हारी जगह नहीं",
+            "romanization": "tumhari jagah nahi",
+            "severity": 7,
+            "translation": "not your place"
+        },
+        {
+            "pattern": "लड़की जैसा",
+            "romanization": "ladki jaisa",
+            "severity": 6,
+            "translation": "like a girl (insult to boys)"
+        },
+        {
+            "pattern": "लड़का जैसी",
+            "romanization": "ladka jaisi",
+            "severity": 6,
+            "translation": "like a boy (insult to girls)"
+        },
+        {
+            "pattern": "हिजड़ा",
+            "romanization": "hijda",
+            "severity": 9,
+            "translation": "transgender (used as slur)"
+        },
+        {
+            "pattern": "छक्का",
+            "romanization": "chakka",
+            "severity": 9,
+            "translation": "LGBTQ+ slur"
+        },
+        {
+            "pattern": "धर्म बदल",
+            "romanization": "dharm badal",
+            "severity": 8,
+            "translation": "change religion (insult)"
+        },
+        {
+            "pattern": "मुसलमान",
+            "romanization": "musalman",
+            "severity": 7,
+            "translation": "Muslim (context-dependent)"
+        },
+        {
+            "pattern": "हिंदू",
+            "romanization": "hindu",
+            "severity": 7,
+            "translation": "Hindu (context-dependent)"
+        },
+        {
+            "pattern": "ईसाई",
+            "romanization": "isai",
+            "severity": 7,
+            "translation": "Christian (context-dependent)"
+        },
+        {
+            "pattern": "तुम जैसे",
+            "romanization": "tum jaise",
+            "severity": 5,
+            "translation": "people like you"
+        },
+        {
+            "pattern": "शर्म नहीं आती",
+            "romanization": "sharm nahi aati",
+            "severity": 6,
+            "translation": "have no shame"
+        },
+        {
+            "pattern": "बेशर्म",
+            "romanization": "besharam",
+            "severity": 6,
+            "translation": "shameless"
+        },
+        {
+            "pattern": "गंदी सोच",
+            "romanization": "gandi soch",
+            "severity": 5,
+            "translation": "dirty mind"
+        },
+        {
+            "pattern": "चरित्रहीन",
+            "romanization": "charitraheen",
+            "severity": 8,
+            "translation": "characterless"
+        },
+        {
+            "pattern": "खराब लड़की",
+            "romanization": "kharab ladki",
+            "severity": 7,
+            "translation": "bad girl"
+        }
+    ],
+    "cyberbullying": [
+        {
+            "pattern": "फोटो वायरल",
+            "romanization": "photo viral",
+            "severity": 9,
+            "translation": "make photo viral"
+        },
+        {
+            "pattern": "वीडियो बना दूंगा",
+            "romanization": "video bana dunga",
+            "severity": 9,
+            "translation": "I'll make a video"
+        },
+        {
+            "pattern": "सबको दिखाऊंगा",
+            "romanization": "sabko dikhaunga",
+            "severity": 8,
+            "translation": "I'll show everyone"
+        },
+        {
+            "pattern": "शेयर कर दूंगा",
+            "romanization": "share kar dunga",
+            "severity": 8,
+            "translation": "I'll share it"
+        },
+        {
+            "pattern": "पोस्ट कर दूंगा",
+            "romanization": "post kar dunga",
+            "severity": 8,
+            "translation": "I'll post it"
+        },
+        {
+            "pattern": "स्क्रीनशॉट ले लिया",
+            "romanization": "screenshot le liya",
+            "severity": 7,
+            "translation": "took screenshot"
+        },
+        {
+            "pattern": "सबूत है मेरे पास",
+            "romanization": "saboot hai mere paas",
+            "severity": 7,
+            "translation": "I have proof"
+        },
+        {
+            "pattern": "अफवाह फैलाऊंगा",
+            "romanization": "afwaah failaunga",
+            "severity": 8,
+            "translation": "I'll spread rumors"
+        },
+        {
+            "pattern": "बदनाम कर दूंगा",
+            "romanization": "badnaam kar dunga",
+            "severity": 9,
+            "translation": "I'll defame you"
+        },
+        {
+            "pattern": "सबको बता दूंगा",
+            "romanization": "sabko bata dunga",
+            "severity": 7,
+            "translation": "I'll tell everyone"
+        },
+        {
+            "pattern": "राज खोल दूंगा",
+            "romanization": "raaz khol dunga",
+            "severity": 8,
+            "translation": "I'll reveal secrets"
+        },
+        {
+            "pattern": "फेक आईडी",
+            "romanization": "fake ID",
+            "severity": 7,
+            "translation": "fake ID"
+        },
+        {
+            "pattern": "हैक कर दूंगा",
+            "romanization": "hack kar dunga",
+            "severity": 9,
+            "translation": "I'll hack"
+        },
+        {
+            "pattern": "अकाउंट हैक",
+            "romanization": "account hack",
+            "severity": 9,
+            "translation": "hack account"
+        },
+        {
+            "pattern": "पासवर्ड पता है",
+            "romanization": "password pata hai",
+            "severity": 8,
+            "translation": "I know password"
+        },
+        {
+            "pattern": "ब्लैकमेल",
+            "romanization": "blackmail",
+            "severity": 10,
+            "translation": "blackmail"
+        },
+        {
+            "pattern": "धमकी",
+            "romanization": "dhamki",
+            "severity": 9,
+            "translation": "threat/blackmail"
+        },
+        {
+            "pattern": "वायरल हो जाएगा",
+            "romanization": "viral ho jayega",
+            "severity": 8,
+            "translation": "it will go viral"
+        },
+        {
+            "pattern": "सोशल मीडिया पर",
+            "romanization": "social media par",
+            "severity": 7,
+            "translation": "on social media"
+        }
+    ],
+    "exclusion": [
+        {
+            "pattern": "तुम्हें नहीं बुलाया",
+            "romanization": "tumhe nahi bulaya",
+            "severity": 6,
+            "translation": "didn't invite you"
+        },
+        {
+            "pattern": "ग्रुप से निकाल दूंगा",
+            "romanization": "group se nikaal dunga",
+            "severity": 7,
+            "translation": "I'll remove from group"
+        },
+        {
+            "pattern": "बात मत करो",
+            "romanization": "baat mat karo",
+            "severity": 5,
+            "translation": "don't talk"
+        },
+        {
+            "pattern": "इग्नोर करो",
+            "romanization": "ignore karo",
+            "severity": 6,
+            "translation": "ignore"
+        },
+        {
+            "pattern": "नजरअंदाज करो",
+            "romanization": "najarandaaz karo",
+            "severity": 6,
+            "translation": "ignore/neglect"
+        },
+        {
+            "pattern": "दूर रहो",
+            "romanization": "door raho",
+            "severity": 5,
+            "translation": "stay away"
+        },
+        {
+            "pattern": "हमारे साथ नहीं",
+            "romanization": "hamare saath nahi",
+            "severity": 6,
+            "translation": "not with us"
+        },
+        {
+            "pattern": "तुम्हें नहीं चाहिए",
+            "romanization": "tumhe nahi chahiye",
+            "severity": 6,
+            "translation": "don't want you"
+        },
+        {
+            "pattern": "शामिल मत करो",
+            "romanization": "shaamil mat karo",
+            "severity": 6,
+            "translation": "don't include"
+        },
+        {
+            "pattern": "अलग रहो",
+            "romanization": "alag raho",
+            "severity": 5,
+            "translation": "stay separate"
+        },
+        {
+            "pattern": "कोई दोस्त नहीं",
+            "romanization": "koi dost nahi",
+            "severity": 7,
+            "translation": "no friends"
+        },
+        {
+            "pattern": "अकेला छोड़ दो",
+            "romanization": "akela chhod do",
+            "severity": 6,
+            "translation": "leave alone"
+        },
+        {
+            "pattern": "बहिष्कार",
+            "romanization": "bahishkaar",
+            "severity": 8,
+            "translation": "boycott"
+        },
+        {
+            "pattern": "किसी से बात मत करना",
+            "romanization": "kisi se baat mat karna",
+            "severity": 7,
+            "translation": "don't talk to anyone"
+        }
+    ],
+    "culturalContext": {
+        "casteDiscrimination": {
+            "severity": 10,
+            "description": "Caste-based discrimination is illegal in India and extremely serious",
+            "keywords": [
+                "जाति",
+                "नीची जाति",
+                "अछूत",
+                "चमार",
+                "भंगी",
+                "शूद्र"
+            ]
+        },
+        "religiousInsults": {
+            "severity": 9,
+            "description": "Religious insults are highly sensitive in multi-religious India",
+            "keywords": [
+                "धर्म",
+                "मुसलमान",
+                "हिंदू",
+                "ईसाई",
+                "धर्म बदल"
+            ]
+        },
+        "colorism": {
+            "severity": 7,
+            "description": "Skin color discrimination is prevalent and harmful",
+            "keywords": [
+                "काला",
+                "काली",
+                "गोरा",
+                "गोरी",
+                "रंग"
+            ]
+        },
+        "lgbtqSlurs": {
+            "severity": 9,
+            "description": "LGBTQ+ slurs are deeply offensive",
+            "keywords": [
+                "हिजड़ा",
+                "छक्का",
+                "चक्का"
+            ]
+        }
+    }
+}

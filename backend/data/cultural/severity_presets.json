@@ -1,0 +1,145 @@
+{
+    "languages": {
+        "india": {
+            "country": "India",
+            "severityMultipliers": {
+                "casteDiscrimination": 2.0,
+                "religiousInsults": 1.8,
+                "colorism": 1.5,
+                "lgbtqSlurs": 1.7
+            },
+            "criticalPatterns": [
+                "caste",
+                "religion",
+                "untouchable",
+                "chakka"
+            ],
+            "legalContext": "Caste discrimination is illegal under Article 15 of Indian Constitution"
+        },
+        "bangladesh": {
+            "country": "Bangladesh",
+            "severityMultipliers": {
+                "religiousInsults": 1.9,
+                "casteDiscrimination": 1.8,
+                "colorism": 1.5
+            },
+            "criticalPatterns": [
+                "religion",
+                "caste",
+                "hindu",
+                "muslim"
+            ],
+            "legalContext": "Religious harmony is constitutionally protected"
+        },
+        "japan": {
+            "country": "Japan",
+            "severityMultipliers": {
+                "ijime": 2.0,
+                "socialExclusion": 1.8,
+                "suicideRelated": 2.0,
+                "indirectAggression": 1.5
+            },
+            "criticalPatterns": [
+                "ijime",
+                "mushi",
+                "shikato",
+                "shine"
+            ],
+            "legalContext": "Ijime prevention is mandated by law; high youth suicide rates"
+        },
+        "korea": {
+            "country": "South Korea",
+            "severityMultipliers": {
+                "wangtta": 2.0,
+                "appearanceBullying": 1.8,
+                "academicPressure": 1.6,
+                "onlineMobBehavior": 1.9,
+                "doxxing": 2.0
+            },
+            "criticalPatterns": [
+                "wangtta",
+                "euntta",
+                "akpeul",
+                "sinsang"
+            ],
+            "legalContext": "Cyberbullying and doxxing are criminal offenses"
+        },
+        "indonesia": {
+            "country": "Indonesia",
+            "severityMultipliers": {
+                "religiousInsults": 2.0,
+                "ethnicTensions": 1.7,
+                "islamicSensitivity": 1.9
+            },
+            "criticalPatterns": [
+                "kafir",
+                "murtad",
+                "babi",
+                "pendatang"
+            ],
+            "legalContext": "Blasphemy laws are strictly enforced; religious harmony is critical"
+        },
+        "nepal": {
+            "country": "Nepal",
+            "severityMultipliers": {
+                "casteDiscrimination": 1.9,
+                "religiousInsults": 1.7,
+                "ethnicTensions": 1.6
+            },
+            "criticalPatterns": [
+                "caste",
+                "dalit",
+                "religion"
+            ],
+            "legalContext": "Caste discrimination is illegal but still prevalent"
+        },
+        "srilanka": {
+            "country": "Sri Lanka",
+            "severityMultipliers": {
+                "ethnicTensions": 1.9,
+                "religiousInsults": 1.8,
+                "languageDiscrimination": 1.6
+            },
+            "criticalPatterns": [
+                "tamil",
+                "sinhala",
+                "religion",
+                "ethnic"
+            ],
+            "legalContext": "Ethnic and religious tensions remain sensitive post-civil war"
+        },
+        "pakistan": {
+            "country": "Pakistan",
+            "severityMultipliers": {
+                "religiousInsults": 2.0,
+                "blasphemy": 2.0,
+                "sectarianTensions": 1.9
+            },
+            "criticalPatterns": [
+                "kafir",
+                "blasphemy",
+                "shia",
+                "sunni"
+            ],
+            "legalContext": "Blasphemy laws carry severe penalties including death"
+        }
+    },
+    "globalDefaults": {
+        "baseSeverityThreshold": 5,
+        "alertThreshold": 7,
+        "criticalThreshold": 9,
+        "contextMultipliers": {
+            "directThreat": 2.0,
+            "selfHarmSuggestion": 2.0,
+            "groupHarassment": 1.5,
+            "repeatedOffense": 1.3,
+            "targetedAtVulnerable": 1.4
+        }
+    },
+    "recommendedActions": {
+        "severity1to3": "Monitor situation, log incident",
+        "severity4to6": "Schedule counseling session, notify parents",
+        "severity7to8": "Immediate counselor intervention, parent meeting required",
+        "severity9to10": "CRITICAL: Contact administration, parents, and authorities immediately"
+    }
+}

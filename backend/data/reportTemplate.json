@@ -1,0 +1,38 @@
+{
+    "reportId": "",
+    "timestamp": "",
+    "incidentType": "",
+    "severity": 0,
+    "status": "new",
+    "participants": {
+        "aggressor": {
+            "id": "",
+            "name": "",
+            "role": "student"
+        },
+        "victim": {
+            "id": "",
+            "name": "",
+            "role": "student"
+        }
+    },
+    "platform": "",
+    "evidence": {
+        "messages": [],
+        "images": [],
+        "context": ""
+    },
+    "analysis": {
+        "detectedPatterns": [],
+        "sentimentScore": 0,
+        "confidenceLevel": 0
+    },
+    "recommendations": [],
+    "assignedTo": "",
+    "notes": "",
+    "followUp": {
+        "required": false,
+        "dueDate": "",
+        "actions": []
+    }
+}

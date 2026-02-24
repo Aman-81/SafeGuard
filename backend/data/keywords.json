@@ -1,0 +1,164 @@
+{
+    "profanity": [
+        {
+            "word": "stupid",
+            "severity": 2
+        },
+        {
+            "word": "idiot",
+            "severity": 2
+        },
+        {
+            "word": "loser",
+            "severity": 3
+        },
+        {
+            "word": "freak",
+            "severity": 3
+        },
+        {
+            "word": "ugly",
+            "severity": 3
+        },
+        {
+            "word": "fat",
+            "severity": 3
+        },
+        {
+            "word": "dumb",
+            "severity": 2
+        },
+        {
+            "word": "worthless",
+            "severity": 4
+        },
+        {
+            "word": "pathetic",
+            "severity": 3
+        }
+    ],
+    "threats": [
+        {
+            "pattern": "kill yourself",
+            "severity": 10
+        },
+        {
+            "pattern": "hurt you",
+            "severity": 8
+        },
+        {
+            "pattern": "beat you up",
+            "severity": 8
+        },
+        {
+            "pattern": "going to get you",
+            "severity": 7
+        },
+        {
+            "pattern": "watch your back",
+            "severity": 6
+        },
+        {
+            "pattern": "you're dead",
+            "severity": 9
+        },
+        {
+            "pattern": "gonna hurt",
+            "severity": 7
+        }
+    ],
+    "harassment": [
+        {
+            "pattern": "nobody likes you",
+            "severity": 5
+        },
+        {
+            "pattern": "everyone hates you",
+            "severity": 6
+        },
+        {
+            "pattern": "kill yourself",
+            "severity": 10
+        },
+        {
+            "pattern": "go die",
+            "severity": 9
+        },
+        {
+            "pattern": "you should die",
+            "severity": 10
+        },
+        {
+            "pattern": "no one wants you",
+            "severity": 6
+        },
+        {
+            "pattern": "you're a mistake",
+            "severity": 7
+        },
+        {
+            "pattern": "waste of space",
+            "severity": 6
+        },
+        {
+            "pattern": "embarrassment",
+            "severity": 4
+        },
+        {
+            "pattern": "attention seeker",
+            "severity": 4
+        }
+    ],
+    "cyberbullying": [
+        {
+            "pattern": "post your address",
+            "severity": 9
+        },
+        {
+            "pattern": "share this everywhere",
+            "severity": 6
+        },
+        {
+            "pattern": "expose you",
+            "severity": 7
+        },
+        {
+            "pattern": "spread rumors",
+            "severity": 6
+        },
+        {
+            "pattern": "tell everyone",
+            "severity": 5
+        },
+        {
+            "pattern": "ruin your life",
+            "severity": 8
+        },
+        {
+            "pattern": "make you regret",
+            "severity": 7
+        }
+    ],
+    "exclusion": [
+        {
+            "pattern": "don't invite",
+            "severity": 4
+        },
+        {
+            "pattern": "not wanted",
+            "severity": 5
+        },
+        {
+            "pattern": "stay away",
+            "severity": 4
+        },
+        {
+            "pattern": "don't talk to",
+            "severity": 4
+        },
+        {
+            "pattern": "ignore them",
+            "severity": 4
+        }
+    ]
+}

@@ -1,0 +1,975 @@
+{
+    "language": "japanese",
+    "languageCode": "jpn",
+    "script": "japanese",
+    "region": "Japan",
+    "version": "1.0",
+    "lastUpdated": "2025-12-12",
+    "totalKeywords": 205,
+    "profanity": [
+        {
+            "word": "バカ",
+            "romanization": "baka",
+            "severity": 4,
+            "translation": "idiot/stupid"
+        },
+        {
+            "word": "馬鹿",
+            "romanization": "baka",
+            "severity": 4,
+            "translation": "idiot/stupid (kanji)"
+        },
+        {
+            "word": "アホ",
+            "romanization": "aho",
+            "severity": 4,
+            "translation": "idiot/fool"
+        },
+        {
+            "word": "クソ",
+            "romanization": "kuso",
+            "severity": 6,
+            "translation": "shit"
+        },
+        {
+            "word": "糞",
+            "romanization": "kuso",
+            "severity": 6,
+            "translation": "shit (kanji)"
+        },
+        {
+            "word": "うざい",
+            "romanization": "uzai",
+            "severity": 5,
+            "translation": "annoying"
+        },
+        {
+            "word": "うるさい",
+            "romanization": "urusai",
+            "severity": 4,
+            "translation": "noisy/shut up"
+        },
+        {
+            "word": "黙れ",
+            "romanization": "damare",
+            "severity": 5,
+            "translation": "shut up"
+        },
+        {
+            "word": "黙れよ",
+            "romanization": "damareyo",
+            "severity": 6,
+            "translation": "shut up (rude)"
+        },
+        {
+            "word": "きもい",
+            "romanization": "kimoi",
+            "severity": 6,
+            "translation": "gross/creepy"
+        },
+        {
+            "word": "気持ち悪い",
+            "romanization": "kimochi warui",
+            "severity": 6,
+            "translation": "disgusting"
+        },
+        {
+            "word": "ブス",
+            "romanization": "busu",
+            "severity": 7,
+            "translation": "ugly"
+        },
+        {
+            "word": "デブ",
+            "romanization": "debu",
+            "severity": 6,
+            "translation": "fat"
+        },
+        {
+            "word": "チビ",
+            "romanization": "chibi",
+            "severity": 5,
+            "translation": "shorty"
+        },
+        {
+            "word": "ダサい",
+            "romanization": "dasai",
+            "severity": 4,
+            "translation": "uncool/lame"
+        },
+        {
+            "word": "くたばれ",
+            "romanization": "kutabare",
+            "severity": 8,
+            "translation": "drop dead"
+        },
+        {
+            "word": "ばかやろう",
+            "romanization": "bakayarou",
+            "severity": 6,
+            "translation": "you idiot"
+        },
+        {
+            "word": "馬鹿野郎",
+            "romanization": "bakayarou",
+            "severity": 6,
+            "translation": "you idiot (kanji)"
+        },
+        {
+            "word": "くそやろう",
+            "romanization": "kusoyarou",
+            "severity": 7,
+            "translation": "you bastard"
+        },
+        {
+            "word": "てめえ",
+            "romanization": "temee",
+            "severity": 6,
+            "translation": "you (rude)"
+        },
+        {
+            "word": "貴様",
+            "romanization": "kisama",
+            "severity": 7,
+            "translation": "you (very rude)"
+        },
+        {
+            "word": "ちくしょう",
+            "romanization": "chikushou",
+            "severity": 6,
+            "translation": "damn it"
+        },
+        {
+            "word": "畜生",
+            "romanization": "chikushou",
+            "severity": 6,
+            "translation": "damn it (kanji)"
+        },
+        {
+            "word": "最低",
+            "romanization": "saitei",
+            "severity": 5,
+            "translation": "the worst"
+        },
+        {
+            "word": "最悪",
+            "romanization": "saiaku",
+            "severity": 5,
+            "translation": "the worst"
+        },
+        {
+            "word": "むかつく",
+            "romanization": "mukatsuku",
+            "severity": 5,
+            "translation": "irritating"
+        },
+        {
+            "word": "ムカつく",
+            "romanization": "mukatsuku",
+            "severity": 5,
+            "translation": "irritating"
+        },
+        {
+            "word": "ウザい",
+            "romanization": "uzai",
+            "severity": 5,
+            "translation": "annoying"
+        },
+        {
+            "word": "キモい",
+            "romanization": "kimoi",
+            "severity": 6,
+            "translation": "gross"
+        },
+        {
+            "word": "クズ",
+            "romanization": "kuzu",
+            "severity": 7,
+            "translation": "trash/scum"
+        },
+        {
+            "word": "屑",
+            "romanization": "kuzu",
+            "severity": 7,
+            "translation": "trash/scum (kanji)"
+        },
+        {
+            "word": "ゴミ",
+            "romanization": "gomi",
+            "severity": 6,
+            "translation": "garbage/trash"
+        },
+        {
+            "word": "カス",
+            "romanization": "kasu",
+            "severity": 7,
+            "translation": "scum/dregs"
+        },
+        {
+            "word": "無能",
+            "romanization": "munou",
+            "severity": 6,
+            "translation": "incompetent/useless"
+        },
+        {
+            "word": "役立たず",
+            "romanization": "yakutatazu",
+            "severity": 6,
+            "translation": "useless"
+        },
+        {
+            "word": "邪魔",
+            "romanization": "jama",
+            "severity": 5,
+            "translation": "in the way"
+        },
+        {
+            "word": "邪魔だ",
+            "romanization": "jama da",
+            "severity": 6,
+            "translation": "you're in the way"
+        },
+        {
+            "word": "消えろ",
+            "romanization": "kiero",
+            "severity": 8,
+            "translation": "disappear/get lost"
+        },
+        {
+            "word": "失せろ",
+            "romanization": "usero",
+            "severity": 8,
+            "translation": "get lost"
+        },
+        {
+            "word": "あっち行け",
+            "romanization": "acchi ike",
+            "severity": 6,
+            "translation": "go away"
+        },
+        {
+            "word": "どっか行け",
+            "romanization": "dokka ike",
+            "severity": 6,
+            "translation": "go somewhere"
+        },
+        {
+            "word": "ダメ人間",
+            "romanization": "dame ningen",
+            "severity": 6,
+            "translation": "worthless person"
+        },
+        {
+            "word": "負け犬",
+            "romanization": "makeinu",
+            "severity": 6,
+            "translation": "loser"
+        },
+        {
+            "word": "陰キャ",
+            "romanization": "inkya",
+            "severity": 6,
+            "translation": "gloomy person"
+        },
+        {
+            "word": "陰キャラ",
+            "romanization": "inkyara",
+            "severity": 6,
+            "translation": "gloomy character"
+        },
+        {
+            "word": "ぼっち",
+            "romanization": "bocchi",
+            "severity": 6,
+            "translation": "loner"
+        },
+        {
+            "word": "オタク",
+            "romanization": "otaku",
+            "severity": 5,
+            "translation": "nerd/geek (insult)"
+        },
+        {
+            "word": "キモオタ",
+            "romanization": "kimoota",
+            "severity": 7,
+            "translation": "gross otaku"
+        },
+        {
+            "word": "根暗",
+            "romanization": "nekura",
+            "severity": 5,
+            "translation": "gloomy person"
+        }
+    ],
+    "threats": [
+        {
+            "pattern": "殺す",
+            "romanization": "korosu",
+            "severity": 10,
+            "translation": "I'll kill you"
+        },
+        {
+            "pattern": "殺してやる",
+            "romanization": "koroshiteyaru",
+            "severity": 10,
+            "translation": "I'll kill you"
+        },
+        {
+            "pattern": "死ね",
+            "romanization": "shine",
+            "severity": 10,
+            "translation": "die"
+        },
+        {
+            "pattern": "死んでしまえ",
+            "romanization": "shinde shimae",
+            "severity": 10,
+            "translation": "go die"
+        },
+        {
+            "pattern": "死んじまえ",
+            "romanization": "shinjimae",
+            "severity": 10,
+            "translation": "go die"
+        },
+        {
+            "pattern": "消えろ",
+            "romanization": "kiero",
+            "severity": 8,
+            "translation": "disappear"
+        },
+        {
+            "pattern": "殴る",
+            "romanization": "naguru",
+            "severity": 9,
+            "translation": "I'll hit you"
+        },
+        {
+            "pattern": "殴ってやる",
+            "romanization": "nagutteyaru",
+            "severity": 9,
+            "translation": "I'll beat you"
+        },
+        {
+            "pattern": "ぶっ殺す",
+            "romanization": "bukkorosu",
+            "severity": 10,
+            "translation": "I'll kill you"
+        },
+        {
+            "pattern": "やっちまう",
+            "romanization": "yacchimau",
+            "severity": 9,
+            "translation": "I'll do you in"
+        },
+        {
+            "pattern": "痛い目",
+            "romanization": "itai me",
+            "severity": 8,
+            "translation": "painful experience"
+        },
+        {
+            "pattern": "痛い目に遭わせる",
+            "romanization": "itai me ni awaseru",
+            "severity": 9,
+            "translation": "make you suffer"
+        },
+        {
+            "pattern": "後悔させる",
+            "romanization": "koukai saseru",
+            "severity": 7,
+            "translation": "make you regret"
+        },
+        {
+            "pattern": "後悔するぞ",
+            "romanization": "koukai suru zo",
+            "severity": 7,
+            "translation": "you'll regret it"
+        },
+        {
+            "pattern": "覚えてろ",
+            "romanization": "oboetero",
+            "severity": 7,
+            "translation": "remember this (threat)"
+        },
+        {
+            "pattern": "覚悟しろ",
+            "romanization": "kakugo shiro",
+            "severity": 8,
+            "translation": "prepare yourself"
+        },
+        {
+            "pattern": "ただじゃおかない",
+            "romanization": "tada ja okanai",
+            "severity": 8,
+            "translation": "won't let you off"
+        },
+        {
+            "pattern": "許さない",
+            "romanization": "yurusanai",
+            "severity": 7,
+            "translation": "won't forgive you"
+        },
+        {
+            "pattern": "絶対に許さない",
+            "romanization": "zettai ni yurusanai",
+            "severity": 8,
+            "translation": "will never forgive"
+        },
+        {
+            "pattern": "ボコボコにする",
+            "romanization": "bokoboko ni suru",
+            "severity": 9,
+            "translation": "beat you up"
+        },
+        {
+            "pattern": "ボコる",
+            "romanization": "bokoru",
+            "severity": 9,
+            "translation": "beat up"
+        },
+        {
+            "pattern": "ボコってやる",
+            "romanization": "bokotteyaru",
+            "severity": 9,
+            "translation": "I'll beat you up"
+        },
+        {
+            "pattern": "めちゃくちゃにする",
+            "romanization": "mechakucha ni suru",
+            "severity": 9,
+            "translation": "mess you up"
+        },
+        {
+            "pattern": "ぶっ飛ばす",
+            "romanization": "buttobasu",
+            "severity": 9,
+            "translation": "knock you out"
+        },
+        {
+            "pattern": "潰す",
+            "romanization": "tsubusu",
+            "severity": 9,
+            "translation": "crush you"
+        },
+        {
+            "pattern": "潰してやる",
+            "romanization": "tsubushiteyaru",
+            "severity": 9,
+            "translation": "I'll crush you"
+        }
+    ],
+    "harassment": [
+        {
+            "pattern": "いじめ",
+            "romanization": "ijime",
+            "severity": 9,
+            "translation": "bullying"
+        },
+        {
+            "pattern": "いじめてやる",
+            "romanization": "ijimeteyaru",
+            "severity": 9,
+            "translation": "I'll bully you"
+        },
+        {
+            "pattern": "無視",
+            "romanization": "mushi",
+            "severity": 8,
+            "translation": "ignore/ostracize"
+        },
+        {
+            "pattern": "無視する",
+            "romanization": "mushi suru",
+            "severity": 8,
+            "translation": "ignore"
+        },
+        {
+            "pattern": "無視しろ",
+            "romanization": "mushi shiro",
+            "severity": 8,
+            "translation": "ignore them"
+        },
+        {
+            "pattern": "シカト",
+            "romanization": "shikato",
+            "severity": 8,
+            "translation": "ignore/ostracize"
+        },
+        {
+            "pattern": "シカトする",
+            "romanization": "shikato suru",
+            "severity": 8,
+            "translation": "ostracize"
+        },
+        {
+            "pattern": "仲間外れ",
+            "romanization": "nakama hazure",
+            "severity": 8,
+            "translation": "exclude from group"
+        },
+        {
+            "pattern": "ハブる",
+            "romanization": "haburu",
+            "severity": 8,
+            "translation": "exclude/ostracize"
+        },
+        {
+            "pattern": "ハブられる",
+            "romanization": "haburareru",
+            "severity": 8,
+            "translation": "being excluded"
+        },
+        {
+            "pattern": "村八分",
+            "romanization": "murahachibu",
+            "severity": 9,
+            "translation": "ostracism"
+        },
+        {
+            "pattern": "誰も相手にしない",
+            "romanization": "dare mo aite ni shinai",
+            "severity": 8,
+            "translation": "nobody will deal with you"
+        },
+        {
+            "pattern": "嫌われてる",
+            "romanization": "kirawareteru",
+            "severity": 7,
+            "translation": "you're hated"
+        },
+        {
+            "pattern": "みんな嫌ってる",
+            "romanization": "minna kiratteru",
+            "severity": 8,
+            "translation": "everyone hates you"
+        },
+        {
+            "pattern": "友達いない",
+            "romanization": "tomodachi inai",
+            "severity": 7,
+            "translation": "you have no friends"
+        },
+        {
+            "pattern": "一人ぼっち",
+            "romanization": "hitoribocchi",
+            "severity": 7,
+            "translation": "all alone"
+        },
+        {
+            "pattern": "孤立",
+            "romanization": "koritsu",
+            "severity": 8,
+            "translation": "isolated"
+        },
+        {
+            "pattern": "孤立してる",
+            "romanization": "koritsu shiteru",
+            "severity": 8,
+            "translation": "you're isolated"
+        },
+        {
+            "pattern": "空気",
+            "romanization": "kuuki",
+            "severity": 7,
+            "translation": "invisible/air"
+        },
+        {
+            "pattern": "空気扱い",
+            "romanization": "kuuki atsukai",
+            "severity": 8,
+            "translation": "treat as air/invisible"
+        },
+        {
+            "pattern": "透明人間",
+            "romanization": "toumei ningen",
+            "severity": 7,
+            "translation": "invisible person"
+        },
+        {
+            "pattern": "存在感ない",
+            "romanization": "sonzaikan nai",
+            "severity": 6,
+            "translation": "no presence"
+        },
+        {
+            "pattern": "誰も話さない",
+            "romanization": "dare mo hanasanai",
+            "severity": 7,
+            "translation": "nobody talks to you"
+        },
+        {
+            "pattern": "話しかけるな",
+            "romanization": "hanashikakeru na",
+            "severity": 6,
+            "translation": "don't talk to me"
+        },
+        {
+            "pattern": "関わるな",
+            "romanization": "kakawaru na",
+            "severity": 6,
+            "translation": "don't get involved"
+        },
+        {
+            "pattern": "近寄るな",
+            "romanization": "chikayoru na",
+            "severity": 6,
+            "translation": "don't come near"
+        },
+        {
+            "pattern": "こっち来るな",
+            "romanization": "kocchi kuru na",
+            "severity": 6,
+            "translation": "don't come here"
+        },
+        {
+            "pattern": "あっち行け",
+            "romanization": "acchi ike",
+            "severity": 6,
+            "translation": "go away"
+        },
+        {
+            "pattern": "臭い",
+            "romanization": "kusai",
+            "severity": 6,
+            "translation": "smelly"
+        },
+        {
+            "pattern": "汚い",
+            "romanization": "kitanai",
+            "severity": 6,
+            "translation": "dirty/filthy"
+        },
+        {
+            "pattern": "貧乏",
+            "romanization": "binbou",
+            "severity": 6,
+            "translation": "poor"
+        },
+        {
+            "pattern": "貧乏人",
+            "romanization": "binbounin",
+            "severity": 7,
+            "translation": "poor person"
+        },
+        {
+            "pattern": "バイ菌",
+            "romanization": "baikin",
+            "severity": 7,
+            "translation": "germ/bacteria (insult)"
+        },
+        {
+            "pattern": "触るな",
+            "romanization": "sawaru na",
+            "severity": 7,
+            "translation": "don't touch"
+        },
+        {
+            "pattern": "汚れる",
+            "romanization": "yogoreru",
+            "severity": 7,
+            "translation": "get dirty (from you)"
+        },
+        {
+            "pattern": "うつる",
+            "romanization": "utsuru",
+            "severity": 7,
+            "translation": "contagious (insult)"
+        },
+        {
+            "pattern": "変態",
+            "romanization": "hentai",
+            "severity": 7,
+            "translation": "pervert"
+        },
+        {
+            "pattern": "変人",
+            "romanization": "henjin",
+            "severity": 6,
+            "translation": "weirdo"
+        },
+        {
+            "pattern": "おかしい",
+            "romanization": "okashii",
+            "severity": 5,
+            "translation": "strange/weird"
+        },
+        {
+            "pattern": "頭おかしい",
+            "romanization": "atama okashii",
+            "severity": 6,
+            "translation": "crazy/insane"
+        }
+    ],
+    "cyberbullying": [
+        {
+            "pattern": "晒す",
+            "romanization": "sarasu",
+            "severity": 9,
+            "translation": "expose/dox"
+        },
+        {
+            "pattern": "晒してやる",
+            "romanization": "sarashiteyaru",
+            "severity": 9,
+            "translation": "I'll expose you"
+        },
+        {
+            "pattern": "拡散",
+            "romanization": "kakusan",
+            "severity": 8,
+            "translation": "spread/share widely"
+        },
+        {
+            "pattern": "拡散する",
+            "romanization": "kakusan suru",
+            "severity": 8,
+            "translation": "spread it"
+        },
+        {
+            "pattern": "バラす",
+            "romanization": "barasu",
+            "severity": 8,
+            "translation": "reveal/expose"
+        },
+        {
+            "pattern": "バラしてやる",
+            "romanization": "barashiteyaru",
+            "severity": 8,
+            "translation": "I'll expose you"
+        },
+        {
+            "pattern": "スクショ",
+            "romanization": "sukusho",
+            "severity": 7,
+            "translation": "screenshot"
+        },
+        {
+            "pattern": "スクショ撮った",
+            "romanization": "sukusho totta",
+            "severity": 7,
+            "translation": "took screenshot"
+        },
+        {
+            "pattern": "証拠ある",
+            "romanization": "shouko aru",
+            "severity": 7,
+            "translation": "I have proof"
+        },
+        {
+            "pattern": "みんなに見せる",
+            "romanization": "minna ni miseru",
+            "severity": 8,
+            "translation": "show everyone"
+        },
+        {
+            "pattern": "みんなに言う",
+            "romanization": "minna ni iu",
+            "severity": 7,
+            "translation": "tell everyone"
+        },
+        {
+            "pattern": "広める",
+            "romanization": "hiromeru",
+            "severity": 8,
+            "translation": "spread"
+        },
+        {
+            "pattern": "噂流す",
+            "romanization": "uwasa nagasu",
+            "severity": 8,
+            "translation": "spread rumors"
+        },
+        {
+            "pattern": "悪口言う",
+            "romanization": "warukuchi iu",
+            "severity": 6,
+            "translation": "badmouth"
+        },
+        {
+            "pattern": "陰口",
+            "romanization": "kageguchi",
+            "severity": 6,
+            "translation": "gossip/badmouth"
+        },
+        {
+            "pattern": "裏で",
+            "romanization": "ura de",
+            "severity": 6,
+            "translation": "behind your back"
+        },
+        {
+            "pattern": "炎上",
+            "romanization": "enjou",
+            "severity": 9,
+            "translation": "flame/attack online"
+        },
+        {
+            "pattern": "炎上させる",
+            "romanization": "enjou saseru",
+            "severity": 9,
+            "translation": "make you go viral (negative)"
+        },
+        {
+            "pattern": "特定",
+            "romanization": "tokutei",
+            "severity": 9,
+            "translation": "identify/dox"
+        },
+        {
+            "pattern": "特定する",
+            "romanization": "tokutei suru",
+            "severity": 9,
+            "translation": "dox you"
+        },
+        {
+            "pattern": "個人情報",
+            "romanization": "kojin jouhou",
+            "severity": 9,
+            "translation": "personal information"
+        },
+        {
+            "pattern": "住所",
+            "romanization": "juusho",
+            "severity": 9,
+            "translation": "address (threat context)"
+        },
+        {
+            "pattern": "電話番号",
+            "romanization": "denwa bangou",
+            "severity": 8,
+            "translation": "phone number (threat)"
+        }
+    ],
+    "exclusion": [
+        {
+            "pattern": "仲間に入れない",
+            "romanization": "nakama ni irenai",
+            "severity": 7,
+            "translation": "won't let you join"
+        },
+        {
+            "pattern": "グループから外す",
+            "romanization": "group kara hazusu",
+            "severity": 7,
+            "translation": "remove from group"
+        },
+        {
+            "pattern": "誘わない",
+            "romanization": "sasowanai",
+            "severity": 6,
+            "translation": "won't invite"
+        },
+        {
+            "pattern": "呼ばない",
+            "romanization": "yobanai",
+            "severity": 6,
+            "translation": "won't call you"
+        },
+        {
+            "pattern": "来ないで",
+            "romanization": "konaide",
+            "severity": 6,
+            "translation": "don't come"
+        },
+        {
+            "pattern": "一緒にいたくない",
+            "romanization": "issho ni itakunai",
+            "severity": 7,
+            "translation": "don't want to be with you"
+        },
+        {
+            "pattern": "あなたとは",
+            "romanization": "anata to wa",
+            "severity": 5,
+            "translation": "with you (negative context)"
+        },
+        {
+            "pattern": "お前とは",
+            "romanization": "omae to wa",
+            "severity": 6,
+            "translation": "with you (rude, negative)"
+        },
+        {
+            "pattern": "関わりたくない",
+            "romanization": "kakawaritakunai",
+            "severity": 6,
+            "translation": "don't want to associate"
+        },
+        {
+            "pattern": "友達じゃない",
+            "romanization": "tomodachi janai",
+            "severity": 6,
+            "translation": "not friends"
+        },
+        {
+            "pattern": "縁切る",
+            "romanization": "enkiru",
+            "severity": 7,
+            "translation": "cut ties"
+        },
+        {
+            "pattern": "ブロック",
+            "romanization": "block",
+            "severity": 5,
+            "translation": "block"
+        },
+        {
+            "pattern": "ブロックする",
+            "romanization": "block suru",
+            "severity": 5,
+            "translation": "I'll block you"
+        },
+        {
+            "pattern": "既読無視",
+            "romanization": "kidoku mushi",
+            "severity": 6,
+            "translation": "read but ignore"
+        }
+    ],
+    "culturalContext": {
+        "ijime": {
+            "severity": 9,
+            "description": "Ijime (いじめ) is systematic bullying, extremely serious in Japan with high suicide rates",
+            "keywords": [
+                "いじめ",
+                "無視",
+                "シカト",
+                "仲間外れ",
+                "ハブる",
+                "村八分"
+            ]
+        },
+        "socialExclusion": {
+            "severity": 8,
+            "description": "Social exclusion and ostracism are particularly harmful in collectivist Japanese culture",
+            "keywords": [
+                "無視",
+                "シカト",
+                "仲間外れ",
+                "ハブる",
+                "孤立",
+                "空気"
+            ]
+        },
+        "indirectAggression": {
+            "severity": 7,
+            "description": "Indirect aggression through ignoring or treating as invisible",
+            "keywords": [
+                "空気",
+                "透明人間",
+                "存在感ない"
+            ]
+        },
+        "suicide": {
+            "severity": 10,
+            "description": "Japan has high youth suicide rates related to bullying",
+            "keywords": [
+                "死ね",
+                "死んでしまえ",
+                "消えろ"
+            ]
+        }
+    }
+}

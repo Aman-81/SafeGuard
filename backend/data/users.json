@@ -1,0 +1,9 @@
+[
+  {
+    "id": "counsellor-1",
+    "name": "Dr. Sarah Johnson",
+    "role": "counsellor",
+    "email": "sarah.johnson@school.edu",
+    "active": true
+  }
+]

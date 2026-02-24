@@ -1,0 +1,953 @@
+{
+    "language": "korean",
+    "languageCode": "kor",
+    "script": "hangul",
+    "region": "Korea",
+    "version": "1.0",
+    "lastUpdated": "2025-12-12",
+    "totalKeywords": 198,
+    "profanity": [
+        {
+            "word": "씨발",
+            "romanization": "ssibal",
+            "severity": 9,
+            "translation": "fuck"
+        },
+        {
+            "word": "병신",
+            "romanization": "byeongsin",
+            "severity": 8,
+            "translation": "retard/idiot"
+        },
+        {
+            "word": "개새끼",
+            "romanization": "gaesaekki",
+            "severity": 9,
+            "translation": "son of a bitch"
+        },
+        {
+            "word": "새끼",
+            "romanization": "saekki",
+            "severity": 7,
+            "translation": "bastard/brat"
+        },
+        {
+            "word": "엿먹어",
+            "romanization": "yeotmeogeo",
+            "severity": 7,
+            "translation": "fuck off"
+        },
+        {
+            "word": "꺼져",
+            "romanization": "kkeojyeo",
+            "severity": 6,
+            "translation": "get lost"
+        },
+        {
+            "word": "닥쳐",
+            "romanization": "dakchyeo",
+            "severity": 6,
+            "translation": "shut up"
+        },
+        {
+            "word": "지랄",
+            "romanization": "jiral",
+            "severity": 7,
+            "translation": "bullshit"
+        },
+        {
+            "word": "개자식",
+            "romanization": "gaejasik",
+            "severity": 8,
+            "translation": "son of a bitch"
+        },
+        {
+            "word": "미친",
+            "romanization": "michin",
+            "severity": 5,
+            "translation": "crazy"
+        },
+        {
+            "word": "미친놈",
+            "romanization": "michinnom",
+            "severity": 6,
+            "translation": "crazy bastard"
+        },
+        {
+            "word": "미친년",
+            "romanization": "michinnyeon",
+            "severity": 7,
+            "translation": "crazy bitch"
+        },
+        {
+            "word": "바보",
+            "romanization": "babo",
+            "severity": 4,
+            "translation": "idiot/fool"
+        },
+        {
+            "word": "멍청이",
+            "romanization": "meongcheongi",
+            "severity": 5,
+            "translation": "stupid person"
+        },
+        {
+            "word": "한심",
+            "romanization": "hansim",
+            "severity": 5,
+            "translation": "pathetic"
+        },
+        {
+            "word": "한심하다",
+            "romanization": "hansimhada",
+            "severity": 5,
+            "translation": "pathetic"
+        },
+        {
+            "word": "쓰레기",
+            "romanization": "sseuregi",
+            "severity": 7,
+            "translation": "trash/garbage"
+        },
+        {
+            "word": "인간쓰레기",
+            "romanization": "ingansseuregi",
+            "severity": 8,
+            "translation": "human trash"
+        },
+        {
+            "word": "찌질",
+            "romanization": "jjijil",
+            "severity": 6,
+            "translation": "loser/pathetic"
+        },
+        {
+            "word": "찌질이",
+            "romanization": "jjijiri",
+            "severity": 6,
+            "translation": "loser"
+        },
+        {
+            "word": "루저",
+            "romanization": "rujeo",
+            "severity": 6,
+            "translation": "loser"
+        },
+        {
+            "word": "패배자",
+            "romanization": "paebaeja",
+            "severity": 6,
+            "translation": "loser"
+        },
+        {
+            "word": "꼴불견",
+            "romanization": "kkolbulgyeon",
+            "severity": 6,
+            "translation": "unbearable sight"
+        },
+        {
+            "word": "역겹다",
+            "romanization": "yeokgyeopda",
+            "severity": 6,
+            "translation": "disgusting"
+        },
+        {
+            "word": "더럽다",
+            "romanization": "deorepda",
+            "severity": 5,
+            "translation": "dirty/filthy"
+        },
+        {
+            "word": "징그럽다",
+            "romanization": "jinggeureopda",
+            "severity": 6,
+            "translation": "gross/creepy"
+        },
+        {
+            "word": "꼴값",
+            "romanization": "kkolgap",
+            "severity": 6,
+            "translation": "acting pathetic"
+        },
+        {
+            "word": "개념없다",
+            "romanization": "gaenyeomeopda",
+            "severity": 5,
+            "translation": "no sense/clueless"
+        },
+        {
+            "word": "답없다",
+            "romanization": "dapeopda",
+            "severity": 5,
+            "translation": "hopeless"
+        },
+        {
+            "word": "좆",
+            "romanization": "jot",
+            "severity": 9,
+            "translation": "dick (vulgar)"
+        },
+        {
+            "word": "좆같다",
+            "romanization": "jotgatda",
+            "severity": 9,
+            "translation": "shitty"
+        },
+        {
+            "word": "ㅅㅂ",
+            "romanization": "sb",
+            "severity": 8,
+            "translation": "fuck (abbreviation)"
+        },
+        {
+            "word": "ㅂㅅ",
+            "romanization": "bs",
+            "severity": 7,
+            "translation": "idiot (abbreviation)"
+        },
+        {
+            "word": "ㄱㅅㄲ",
+            "romanization": "gsk",
+            "severity": 8,
+            "translation": "son of a bitch (abbr)"
+        }
+    ],
+    "threats": [
+        {
+            "pattern": "죽여버린다",
+            "romanization": "jugyeobeorinda",
+            "severity": 10,
+            "translation": "I'll kill you"
+        },
+        {
+            "pattern": "죽인다",
+            "romanization": "juginda",
+            "severity": 10,
+            "translation": "I'll kill you"
+        },
+        {
+            "pattern": "죽을래",
+            "romanization": "jugeullae",
+            "severity": 10,
+            "translation": "want to die?"
+        },
+        {
+            "pattern": "패버린다",
+            "romanization": "paebeorinda",
+            "severity": 9,
+            "translation": "I'll beat you up"
+        },
+        {
+            "pattern": "때린다",
+            "romanization": "ttaerinda",
+            "severity": 9,
+            "translation": "I'll hit you"
+        },
+        {
+            "pattern": "혼내준다",
+            "romanization": "honnaejunda",
+            "severity": 8,
+            "translation": "I'll teach you a lesson"
+        },
+        {
+            "pattern": "가만안둔다",
+            "romanization": "gamanandunda",
+            "severity": 8,
+            "translation": "won't let you off"
+        },
+        {
+            "pattern": "후회할거야",
+            "romanization": "huhoehalgeo ya",
+            "severity": 7,
+            "translation": "you'll regret it"
+        },
+        {
+            "pattern": "후회하게해줄게",
+            "romanization": "huhoehagehaejulge",
+            "severity": 8,
+            "translation": "I'll make you regret"
+        },
+        {
+            "pattern": "두고봐",
+            "romanization": "dugobwa",
+            "severity": 7,
+            "translation": "you'll see"
+        },
+        {
+            "pattern": "기억해둬",
+            "romanization": "gieokaedwo",
+            "severity": 7,
+            "translation": "remember this"
+        },
+        {
+            "pattern": "각오해",
+            "romanization": "gagohae",
+            "severity": 8,
+            "translation": "prepare yourself"
+        },
+        {
+            "pattern": "죽고싶어",
+            "romanization": "jukgosipeo",
+            "severity": 9,
+            "translation": "want to die?"
+        },
+        {
+            "pattern": "죽어",
+            "romanization": "jugeo",
+            "severity": 10,
+            "translation": "die"
+        },
+        {
+            "pattern": "꺼져죽어",
+            "romanization": "kkeojyeojugeo",
+            "severity": 10,
+            "translation": "fuck off and die"
+        },
+        {
+            "pattern": "박살낸다",
+            "romanization": "baksallaenda",
+            "severity": 9,
+            "translation": "I'll destroy you"
+        },
+        {
+            "pattern": "망하게해줄게",
+            "romanization": "manghagehaejulge",
+            "severity": 9,
+            "translation": "I'll ruin you"
+        },
+        {
+            "pattern": "인생망치다",
+            "romanization": "insaengmangchida",
+            "severity": 9,
+            "translation": "ruin your life"
+        },
+        {
+            "pattern": "끝장낸다",
+            "romanization": "kkeutjangnaenda",
+            "severity": 9,
+            "translation": "I'll finish you"
+        },
+        {
+            "pattern": "가족한테",
+            "romanization": "gajokante",
+            "severity": 9,
+            "translation": "to your family (threat)"
+        },
+        {
+            "pattern": "부모님한테",
+            "romanization": "bumonimhante",
+            "severity": 8,
+            "translation": "to your parents (threat)"
+        }
+    ],
+    "harassment": [
+        {
+            "pattern": "왕따",
+            "romanization": "wangtta",
+            "severity": 9,
+            "translation": "outcast/bullying victim"
+        },
+        {
+            "pattern": "은따",
+            "romanization": "euntta",
+            "severity": 9,
+            "translation": "secret outcast"
+        },
+        {
+            "pattern": "외톨이",
+            "romanization": "oetori",
+            "severity": 7,
+            "translation": "loner"
+        },
+        {
+            "pattern": "따돌림",
+            "romanization": "ttadollim",
+            "severity": 9,
+            "translation": "ostracism/bullying"
+        },
+        {
+            "pattern": "왕따시키다",
+            "romanization": "wangttasikida",
+            "severity": 9,
+            "translation": "make someone an outcast"
+        },
+        {
+            "pattern": "못생겼어",
+            "romanization": "motsaenggyeosseo",
+            "severity": 7,
+            "translation": "you're ugly"
+        },
+        {
+            "pattern": "못생긴",
+            "romanization": "motsaenggin",
+            "severity": 7,
+            "translation": "ugly"
+        },
+        {
+            "pattern": "뚱뚱해",
+            "romanization": "ttungttunghae",
+            "severity": 6,
+            "translation": "you're fat"
+        },
+        {
+            "pattern": "뚱보",
+            "romanization": "ttungbo",
+            "severity": 6,
+            "translation": "fatty"
+        },
+        {
+            "pattern": "돼지",
+            "romanization": "dwaeji",
+            "severity": 7,
+            "translation": "pig"
+        },
+        {
+            "pattern": "말라깽이",
+            "romanization": "mallakaengi",
+            "severity": 6,
+            "translation": "skinny/scrawny"
+        },
+        {
+            "pattern": "키작아",
+            "romanization": "kijaga",
+            "severity": 5,
+            "translation": "you're short"
+        },
+        {
+            "pattern": "난쟁이",
+            "romanization": "nanjae ngi",
+            "severity": 6,
+            "translation": "dwarf/shorty"
+        },
+        {
+            "pattern": "외모",
+            "romanization": "oemo",
+            "severity": 5,
+            "translation": "appearance (negative context)"
+        },
+        {
+            "pattern": "외모지상주의",
+            "romanization": "oemojisangjuui",
+            "severity": 7,
+            "translation": "lookism"
+        },
+        {
+            "pattern": "얼굴",
+            "romanization": "eolgul",
+            "severity": 5,
+            "translation": "face (negative context)"
+        },
+        {
+            "pattern": "성형",
+            "romanization": "seonghyeong",
+            "severity": 6,
+            "translation": "plastic surgery (insult)"
+        },
+        {
+            "pattern": "성형괴물",
+            "romanization": "seonghyeonggoemul",
+            "severity": 7,
+            "translation": "plastic surgery monster"
+        },
+        {
+            "pattern": "가난뱅이",
+            "romanization": "gananbaengi",
+            "severity": 7,
+            "translation": "poor person"
+        },
+        {
+            "pattern": "거지",
+            "romanization": "geoji",
+            "severity": 7,
+            "translation": "beggar"
+        },
+        {
+            "pattern": "가난",
+            "romanization": "ganan",
+            "severity": 6,
+            "translation": "poor"
+        },
+        {
+            "pattern": "돈없어",
+            "romanization": "doneopsseo",
+            "severity": 6,
+            "translation": "no money"
+        },
+        {
+            "pattern": "공부못해",
+            "romanization": "gongbumothae",
+            "severity": 6,
+            "translation": "bad at studying"
+        },
+        {
+            "pattern": "성적",
+            "romanization": "seongjeok",
+            "severity": 5,
+            "translation": "grades (negative context)"
+        },
+        {
+            "pattern": "꼴찌",
+            "romanization": "kkoljji",
+            "severity": 6,
+            "translation": "last place"
+        },
+        {
+            "pattern": "바보같아",
+            "romanization": "babogata",
+            "severity": 5,
+            "translation": "you're stupid"
+        },
+        {
+            "pattern": "머리나쁘다",
+            "romanization": "meorinappeu da",
+            "severity": 5,
+            "translation": "dumb"
+        },
+        {
+            "pattern": "친구없어",
+            "romanization": "chingueopsseo",
+            "severity": 7,
+            "translation": "you have no friends"
+        },
+        {
+            "pattern": "아무도안좋아해",
+            "romanization": "amudoanjoahae",
+            "severity": 8,
+            "translation": "nobody likes you"
+        },
+        {
+            "pattern": "다싫어해",
+            "romanization": "dasilheohae",
+            "severity": 8,
+            "translation": "everyone hates you"
+        },
+        {
+            "pattern": "혼자놀아",
+            "romanization": "honjanora",
+            "severity": 7,
+            "translation": "play alone"
+        },
+        {
+            "pattern": "혼자있어",
+            "romanization": "honjaisseo",
+            "severity": 7,
+            "translation": "be alone"
+        },
+        {
+            "pattern": "냄새나",
+            "romanization": "naemsaena",
+            "severity": 6,
+            "translation": "you smell"
+        },
+        {
+            "pattern": "더럽다",
+            "romanization": "deorepda",
+            "severity": 6,
+            "translation": "dirty"
+        },
+        {
+            "pattern": "지저분",
+            "romanization": "jijeo bun",
+            "severity": 5,
+            "translation": "messy/dirty"
+        },
+        {
+            "pattern": "촌스럽다",
+            "romanization": "chonseureopda",
+            "severity": 5,
+            "translation": "tacky/uncool"
+        },
+        {
+            "pattern": "촌놈",
+            "romanization": "chonnom",
+            "severity": 6,
+            "translation": "country bumpkin"
+        },
+        {
+            "pattern": "따라하지마",
+            "romanization": "ttarahajima",
+            "severity": 5,
+            "translation": "don't copy me"
+        },
+        {
+            "pattern": "베끼지마",
+            "romanization": "bekkijima",
+            "severity": 5,
+            "translation": "don't copy"
+        },
+        {
+            "pattern": "짝사랑",
+            "romanization": "jjaksarang",
+            "severity": 5,
+            "translation": "one-sided love (mocking)"
+        },
+        {
+            "pattern": "스토커",
+            "romanization": "seutoker",
+            "severity": 7,
+            "translation": "stalker"
+        }
+    ],
+    "cyberbullying": [
+        {
+            "pattern": "악플",
+            "romanization": "akpeul",
+            "severity": 8,
+            "translation": "malicious comment"
+        },
+        {
+            "pattern": "악성댓글",
+            "romanization": "akseo ngdaetgeul",
+            "severity": 8,
+            "translation": "malicious comment"
+        },
+        {
+            "pattern": "캡쳐",
+            "romanization": "kaepchyeo",
+            "severity": 7,
+            "translation": "screenshot/capture"
+        },
+        {
+            "pattern": "캡쳐했어",
+            "romanization": "kaepchyeohaesseo",
+            "severity": 7,
+            "translation": "took screenshot"
+        },
+        {
+            "pattern": "퍼뜨린다",
+            "romanization": "peotteuri nda",
+            "severity": 8,
+            "translation": "I'll spread it"
+        },
+        {
+            "pattern": "공유",
+            "romanization": "gongyou",
+            "severity": 7,
+            "translation": "share (threat context)"
+        },
+        {
+            "pattern": "다올린다",
+            "romanization": "daollinda",
+            "severity": 8,
+            "translation": "I'll post it all"
+        },
+        {
+            "pattern": "올려버린다",
+            "romanization": "ollyeobeorinda",
+            "severity": 8,
+            "translation": "I'll upload it"
+        },
+        {
+            "pattern": "소문낸다",
+            "romanization": "somunnaenda",
+            "severity": 8,
+            "translation": "I'll spread rumors"
+        },
+        {
+            "pattern": "소문",
+            "romanization": "somun",
+            "severity": 6,
+            "translation": "rumor"
+        },
+        {
+            "pattern": "뒷담",
+            "romanization": "dwitdam",
+            "severity": 6,
+            "translation": "gossip/badmouth"
+        },
+        {
+            "pattern": "뒷담화",
+            "romanization": "dwitdamhwa",
+            "severity": 6,
+            "translation": "gossip"
+        },
+        {
+            "pattern": "욕하다",
+            "romanization": "yokhada",
+            "severity": 6,
+            "translation": "curse/insult"
+        },
+        {
+            "pattern": "단톡방",
+            "romanization": "dantokbang",
+            "severity": 6,
+            "translation": "group chat (negative context)"
+        },
+        {
+            "pattern": "단톡",
+            "romanization": "dantok",
+            "severity": 6,
+            "translation": "group chat"
+        },
+        {
+            "pattern": "카톡",
+            "romanization": "katok",
+            "severity": 5,
+            "translation": "KakaoTalk (context)"
+        },
+        {
+            "pattern": "증거있어",
+            "romanization": "jeungeoisseo",
+            "severity": 7,
+            "translation": "I have proof"
+        },
+        {
+            "pattern": "증거",
+            "romanization": "jeunggeo",
+            "severity": 6,
+            "translation": "evidence/proof"
+        },
+        {
+            "pattern": "신상",
+            "romanization": "sinsang",
+            "severity": 9,
+            "translation": "personal info/dox"
+        },
+        {
+            "pattern": "신상털기",
+            "romanization": "sinsangteolgi",
+            "severity": 10,
+            "translation": "doxxing"
+        },
+        {
+            "pattern": "신상공개",
+            "romanization": "sinsanggonggae",
+            "severity": 10,
+            "translation": "reveal personal info"
+        },
+        {
+            "pattern": "주소",
+            "romanization": "juso",
+            "severity": 9,
+            "translation": "address (threat)"
+        },
+        {
+            "pattern": "전화번호",
+            "romanization": "jeonhwabeonho",
+            "severity": 8,
+            "translation": "phone number (threat)"
+        },
+        {
+            "pattern": "학교",
+            "romanization": "hakgyo",
+            "severity": 6,
+            "translation": "school (threat context)"
+        },
+        {
+            "pattern": "반",
+            "romanization": "ban",
+            "severity": 5,
+            "translation": "class (threat context)"
+        },
+        {
+            "pattern": "다알아",
+            "romanization": "daalaa",
+            "severity": 7,
+            "translation": "I know everything"
+        },
+        {
+            "pattern": "알고있어",
+            "romanization": "algoisseo",
+            "severity": 7,
+            "translation": "I know"
+        },
+        {
+            "pattern": "비밀",
+            "romanization": "bimil",
+            "severity": 6,
+            "translation": "secret (threat context)"
+        },
+        {
+            "pattern": "폭로",
+            "romanization": "pokro",
+            "severity": 8,
+            "translation": "expose/reveal"
+        },
+        {
+            "pattern": "폭로한다",
+            "romanization": "pokrohanda",
+            "severity": 8,
+            "translation": "I'll expose"
+        }
+    ],
+    "exclusion": [
+        {
+            "pattern": "빼",
+            "romanization": "ppae",
+            "severity": 6,
+            "translation": "exclude"
+        },
+        {
+            "pattern": "빼버려",
+            "romanization": "ppaebeoryeo",
+            "severity": 7,
+            "translation": "kick them out"
+        },
+        {
+            "pattern": "안끼워줘",
+            "romanization": "ankkiwojwo",
+            "severity": 7,
+            "translation": "don't include them"
+        },
+        {
+            "pattern": "같이안놀아",
+            "romanization": "gachiannora",
+            "severity": 7,
+            "translation": "don't play together"
+        },
+        {
+            "pattern": "무시해",
+            "romanization": "musihae",
+            "severity": 7,
+            "translation": "ignore"
+        },
+        {
+            "pattern": "무시",
+            "romanization": "musi",
+            "severity": 7,
+            "translation": "ignore"
+        },
+        {
+            "pattern": "씹어",
+            "romanization": "ssibeo",
+            "severity": 7,
+            "translation": "ignore (slang)"
+        },
+        {
+            "pattern": "씹",
+            "romanization": "ssip",
+            "severity": 7,
+            "translation": "ignore (slang)"
+        },
+        {
+            "pattern": "걸러",
+            "romanization": "geolleo",
+            "severity": 6,
+            "translation": "filter out/exclude"
+        },
+        {
+            "pattern": "차단",
+            "romanization": "chadan",
+            "severity": 6,
+            "translation": "block"
+        },
+        {
+            "pattern": "차단해",
+            "romanization": "chadanhae",
+            "severity": 6,
+            "translation": "block them"
+        },
+        {
+            "pattern": "안받아",
+            "romanization": "anbada",
+            "severity": 6,
+            "translation": "don't accept"
+        },
+        {
+            "pattern": "안받아줘",
+            "romanization": "anbadajwo",
+            "severity": 6,
+            "translation": "don't accept them"
+        },
+        {
+            "pattern": "안끼워",
+            "romanization": "ankkiwo",
+            "severity": 7,
+            "translation": "don't include"
+        },
+        {
+            "pattern": "혼자있어",
+            "romanization": "honjaisseo",
+            "severity": 7,
+            "translation": "stay alone"
+        },
+        {
+            "pattern": "혼자해",
+            "romanization": "honjahae",
+            "severity": 6,
+            "translation": "do it alone"
+        },
+        {
+            "pattern": "너빼고",
+            "romanization": "neoppaego",
+            "severity": 7,
+            "translation": "except you"
+        },
+        {
+            "pattern": "너만빼고",
+            "romanization": "neomanppaego",
+            "severity": 8,
+            "translation": "everyone except you"
+        },
+        {
+            "pattern": "안부른다",
+            "romanization": "anbureunda",
+            "severity": 6,
+            "translation": "won't invite"
+        },
+        {
+            "pattern": "오지마",
+            "romanization": "ojima",
+            "severity": 6,
+            "translation": "don't come"
+        },
+        {
+            "pattern": "끼지마",
+            "romanization": "kkijima",
+            "severity": 7,
+            "translation": "don't butt in"
+        }
+    ],
+    "culturalContext": {
+        "wangtta": {
+            "severity": 9,
+            "description": "Wangtta (왕따) is systematic group bullying/ostracism, extremely serious in Korea",
+            "keywords": [
+                "왕따",
+                "은따",
+                "따돌림",
+                "외톨이"
+            ]
+        },
+        "appearanceBullying": {
+            "severity": 8,
+            "description": "Appearance-based bullying is prevalent due to beauty standards pressure",
+            "keywords": [
+                "못생겼어",
+                "뚱뚱해",
+                "외모",
+                "외모지상주의",
+                "성형"
+            ]
+        },
+        "academicPressure": {
+            "severity": 7,
+            "description": "Academic performance-based harassment due to intense education culture",
+            "keywords": [
+                "공부못해",
+                "성적",
+                "꼴찌",
+                "머리나쁘다"
+            ]
+        },
+        "onlineMobBehavior": {
+            "severity": 9,
+            "description": "Malicious online comments (악플) and doxxing are serious issues",
+            "keywords": [
+                "악플",
+                "악성댓글",
+                "신상털기",
+                "신상공개"
+            ]
+        },
+        "socialHierarchy": {
+            "severity": 7,
+            "description": "Social hierarchy and class-based discrimination",
+            "keywords": [
+                "가난뱅이",
+                "거지",
+                "촌놈"
+            ]
+        }
+    }
+}

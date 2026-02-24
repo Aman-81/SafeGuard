@@ -1,0 +1,474 @@
+{
+    "language": "indonesian",
+    "languageCode": "ind",
+    "script": "latin",
+    "region": "Indonesia",
+    "version": "1.0",
+    "lastUpdated": "2025-12-12",
+    "totalKeywords": 145,
+    "profanity": [
+        {
+            "word": "bangsat",
+            "severity": 7,
+            "translation": "bastard"
+        },
+        {
+            "word": "tolol",
+            "severity": 6,
+            "translation": "stupid/idiot"
+        },
+        {
+            "word": "bodoh",
+            "severity": 5,
+            "translation": "stupid"
+        },
+        {
+            "word": "goblok",
+            "severity": 6,
+            "translation": "idiot"
+        },
+        {
+            "word": "anjing",
+            "severity": 7,
+            "translation": "dog (insult)"
+        },
+        {
+            "word": "babi",
+            "severity": 8,
+            "translation": "pig (very offensive)"
+        },
+        {
+            "word": "kampret",
+            "severity": 6,
+            "translation": "bat (insult)"
+        },
+        {
+            "word": "tai",
+            "severity": 7,
+            "translation": "shit"
+        },
+        {
+            "word": "sialan",
+            "severity": 7,
+            "translation": "damn"
+        },
+        {
+            "word": "brengsek",
+            "severity": 7,
+            "translation": "bastard"
+        },
+        {
+            "word": "bajingan",
+            "severity": 7,
+            "translation": "scoundrel"
+        },
+        {
+            "word": "sampah",
+            "severity": 6,
+            "translation": "trash/garbage"
+        },
+        {
+            "word": "setan",
+            "severity": 6,
+            "translation": "devil"
+        },
+        {
+            "word": "iblis",
+            "severity": 6,
+            "translation": "demon"
+        },
+        {
+            "word": "monyet",
+            "severity": 6,
+            "translation": "monkey (insult)"
+        },
+        {
+            "word": "kunyuk",
+            "severity": 6,
+            "translation": "ape (insult)"
+        },
+        {
+            "word": "pecundang",
+            "severity": 5,
+            "translation": "loser"
+        },
+        {
+            "word": "pengecut",
+            "severity": 5,
+            "translation": "coward"
+        },
+        {
+            "word": "penjahat",
+            "severity": 6,
+            "translation": "criminal"
+        },
+        {
+            "word": "mampus",
+            "severity": 8,
+            "translation": "die/perish"
+        }
+    ],
+    "threats": [
+        {
+            "pattern": "aku akan membunuhmu",
+            "severity": 10,
+            "translation": "I will kill you"
+        },
+        {
+            "pattern": "bunuh diri",
+            "severity": 10,
+            "translation": "kill yourself"
+        },
+        {
+            "pattern": "mati saja",
+            "severity": 10,
+            "translation": "just die"
+        },
+        {
+            "pattern": "akan kubunuh",
+            "severity": 10,
+            "translation": "I will kill"
+        },
+        {
+            "pattern": "akan kupukul",
+            "severity": 9,
+            "translation": "I will hit you"
+        },
+        {
+            "pattern": "akan kuhajar",
+            "severity": 9,
+            "translation": "I will beat you up"
+        },
+        {
+            "pattern": "akan kuhancurkan",
+            "severity": 9,
+            "translation": "I will destroy you"
+        },
+        {
+            "pattern": "awas kamu",
+            "severity": 7,
+            "translation": "watch out"
+        },
+        {
+            "pattern": "kamu akan menyesal",
+            "severity": 7,
+            "translation": "you'll regret it"
+        },
+        {
+            "pattern": "tunggu pembalasanku",
+            "severity": 8,
+            "translation": "wait for my revenge"
+        },
+        {
+            "pattern": "akan kubuat kamu menderita",
+            "severity": 9,
+            "translation": "I'll make you suffer"
+        },
+        {
+            "pattern": "akan kurusak hidupmu",
+            "severity": 9,
+            "translation": "I'll ruin your life"
+        },
+        {
+            "pattern": "keluargamu dalam bahaya",
+            "severity": 9,
+            "translation": "your family is in danger"
+        }
+    ],
+    "harassment": [
+        {
+            "pattern": "tidak ada yang menyukaimu",
+            "severity": 7,
+            "translation": "nobody likes you"
+        },
+        {
+            "pattern": "semua orang membencimu",
+            "severity": 8,
+            "translation": "everyone hates you"
+        },
+        {
+            "pattern": "kamu jelek",
+            "severity": 6,
+            "translation": "you're ugly"
+        },
+        {
+            "pattern": "kamu gemuk",
+            "severity": 5,
+            "translation": "you're fat"
+        },
+        {
+            "pattern": "kamu hitam",
+            "severity": 7,
+            "translation": "you're dark (colorism)"
+        },
+        {
+            "pattern": "kamu miskin",
+            "severity": 6,
+            "translation": "you're poor"
+        },
+        {
+            "pattern": "orang miskin",
+            "severity": 6,
+            "translation": "poor person"
+        },
+        {
+            "pattern": "tidak punya teman",
+            "severity": 7,
+            "translation": "have no friends"
+        },
+        {
+            "pattern": "sendiri saja",
+            "severity": 6,
+            "translation": "alone"
+        },
+        {
+            "pattern": "tidak ada gunanya",
+            "severity": 6,
+            "translation": "you're useless"
+        },
+        {
+            "pattern": "tidak berguna",
+            "severity": 6,
+            "translation": "useless"
+        },
+        {
+            "pattern": "bodoh sekali",
+            "severity": 5,
+            "translation": "very stupid"
+        },
+        {
+            "pattern": "tidak pintar",
+            "severity": 5,
+            "translation": "not smart"
+        },
+        {
+            "pattern": "kamu bau",
+            "severity": 5,
+            "translation": "you smell"
+        },
+        {
+            "pattern": "kotor",
+            "severity": 5,
+            "translation": "dirty"
+        },
+        {
+            "pattern": "tidak sopan",
+            "severity": 5,
+            "translation": "rude"
+        },
+        {
+            "pattern": "kafir",
+            "severity": 9,
+            "translation": "infidel (religious insult)"
+        },
+        {
+            "pattern": "murtad",
+            "severity": 9,
+            "translation": "apostate (religious insult)"
+        },
+        {
+            "pattern": "tidak beragama",
+            "severity": 7,
+            "translation": "no religion (insult)"
+        },
+        {
+            "pattern": "pendatang",
+            "severity": 7,
+            "translation": "immigrant/outsider"
+        },
+        {
+            "pattern": "bukan orang sini",
+            "severity": 6,
+            "translation": "not from here"
+        },
+        {
+            "pattern": "tidak pantas",
+            "severity": 5,
+            "translation": "not worthy"
+        },
+        {
+            "pattern": "memalukan",
+            "severity": 6,
+            "translation": "embarrassing/shameful"
+        },
+        {
+            "pattern": "tidak punya malu",
+            "severity": 6,
+            "translation": "have no shame"
+        }
+    ],
+    "cyberbullying": [
+        {
+            "pattern": "akan kusebar fotomu",
+            "severity": 9,
+            "translation": "I'll spread your photos"
+        },
+        {
+            "pattern": "akan viral",
+            "severity": 8,
+            "translation": "will go viral"
+        },
+        {
+            "pattern": "akan kutunjukkan ke semua orang",
+            "severity": 8,
+            "translation": "I'll show everyone"
+        },
+        {
+            "pattern": "akan kushare",
+            "severity": 8,
+            "translation": "I'll share it"
+        },
+        {
+            "pattern": "akan kuposting",
+            "severity": 8,
+            "translation": "I'll post it"
+        },
+        {
+            "pattern": "sudah kuscreenshot",
+            "severity": 7,
+            "translation": "already screenshotted"
+        },
+        {
+            "pattern": "ada buktinya",
+            "severity": 7,
+            "translation": "have proof"
+        },
+        {
+            "pattern": "akan kusebar gosip",
+            "severity": 8,
+            "translation": "I'll spread gossip"
+        },
+        {
+            "pattern": "akan kuhancurkan reputasimu",
+            "severity": 9,
+            "translation": "I'll destroy your reputation"
+        },
+        {
+            "pattern": "akan kuberitahu semua orang",
+            "severity": 7,
+            "translation": "I'll tell everyone"
+        },
+        {
+            "pattern": "akan kubongkar rahasiamu",
+            "severity": 8,
+            "translation": "I'll expose your secrets"
+        },
+        {
+            "pattern": "akan kuhack",
+            "severity": 9,
+            "translation": "I'll hack"
+        },
+        {
+            "pattern": "akan kublacklist",
+            "severity": 8,
+            "translation": "I'll blackmail"
+        },
+        {
+            "pattern": "tahu alamatmu",
+            "severity": 9,
+            "translation": "know your address"
+        },
+        {
+            "pattern": "tahu sekolahmu",
+            "severity": 8,
+            "translation": "know your school"
+        }
+    ],
+    "exclusion": [
+        {
+            "pattern": "jangan undang dia",
+            "severity": 6,
+            "translation": "don't invite them"
+        },
+        {
+            "pattern": "jangan ajak",
+            "severity": 6,
+            "translation": "don't include"
+        },
+        {
+            "pattern": "keluarkan dari grup",
+            "severity": 7,
+            "translation": "remove from group"
+        },
+        {
+            "pattern": "jangan bicara dengannya",
+            "severity": 6,
+            "translation": "don't talk to them"
+        },
+        {
+            "pattern": "abaikan saja",
+            "severity": 7,
+            "translation": "just ignore"
+        },
+        {
+            "pattern": "jauhi dia",
+            "severity": 6,
+            "translation": "stay away from them"
+        },
+        {
+            "pattern": "tidak bersama kami",
+            "severity": 6,
+            "translation": "not with us"
+        },
+        {
+            "pattern": "tidak kami terima",
+            "severity": 6,
+            "translation": "we don't accept"
+        },
+        {
+            "pattern": "tidak termasuk",
+            "severity": 6,
+            "translation": "not included"
+        },
+        {
+            "pattern": "sendirian saja",
+            "severity": 6,
+            "translation": "alone only"
+        },
+        {
+            "pattern": "bukan teman",
+            "severity": 6,
+            "translation": "not friends"
+        },
+        {
+            "pattern": "akan kublock",
+            "severity": 5,
+            "translation": "I'll block you"
+        },
+        {
+            "pattern": "jangan datang",
+            "severity": 6,
+            "translation": "don't come"
+        }
+    ],
+    "culturalContext": {
+        "religiousInsults": {
+            "severity": 9,
+            "description": "Religious insults are extremely serious in Muslim-majority Indonesia",
+            "keywords": [
+                "kafir",
+                "murtad",
+                "tidak beragama",
+                "babi"
+            ]
+        },
+        "ethnicTensions": {
+            "severity": 8,
+            "description": "Ethnic and regional discrimination",
+            "keywords": [
+                "pendatang",
+                "bukan orang sini"
+            ]
+        },
+        "islamicSensitivity": {
+            "severity": 9,
+            "description": "Islamic religious sensitivity is very high",
+            "keywords": [
+                "kafir",
+                "murtad",
+                "babi",
+                "iblis"
+            ]
+        }
+    }
+}

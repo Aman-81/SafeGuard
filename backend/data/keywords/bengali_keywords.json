@@ -1,0 +1,468 @@
+{
+    "language": "bengali",
+    "languageCode": "ben",
+    "script": "bengali",
+    "region": "Bangladesh/India",
+    "version": "1.0",
+    "lastUpdated": "2025-12-12",
+    "totalKeywords": 152,
+    "profanity": [
+        {
+            "word": "গাধা",
+            "romanization": "gadha",
+            "severity": 5,
+            "translation": "donkey/stupid"
+        },
+        {
+            "word": "বোকা",
+            "romanization": "boka",
+            "severity": 4,
+            "translation": "fool/idiot"
+        },
+        {
+            "word": "মূর্খ",
+            "romanization": "murkh",
+            "severity": 5,
+            "translation": "idiot"
+        },
+        {
+            "word": "পাগল",
+            "romanization": "pagol",
+            "severity": 4,
+            "translation": "crazy"
+        },
+        {
+            "word": "চুপ কর",
+            "romanization": "chup koro",
+            "severity": 4,
+            "translation": "shut up"
+        },
+        {
+            "word": "হারামী",
+            "romanization": "harami",
+            "severity": 7,
+            "translation": "bastard"
+        },
+        {
+            "word": "কুত্তা",
+            "romanization": "kutta",
+            "severity": 6,
+            "translation": "dog (insult)"
+        },
+        {
+            "word": "শুয়োর",
+            "romanization": "shuor",
+            "severity": 7,
+            "translation": "pig"
+        },
+        {
+            "word": "বদমাশ",
+            "romanization": "bodmash",
+            "severity": 6,
+            "translation": "rogue"
+        },
+        {
+            "word": "নোংরা",
+            "romanization": "nongra",
+            "severity": 5,
+            "translation": "dirty/filthy"
+        },
+        {
+            "word": "বেকার",
+            "romanization": "bekar",
+            "severity": 5,
+            "translation": "useless"
+        },
+        {
+            "word": "নিকম্মা",
+            "romanization": "nikomma",
+            "severity": 5,
+            "translation": "worthless"
+        },
+        {
+            "word": "ছাগল",
+            "romanization": "chagol",
+            "severity": 5,
+            "translation": "goat (insult)"
+        },
+        {
+            "word": "হাস্যকর",
+            "romanization": "hashyokor",
+            "severity": 4,
+            "translation": "ridiculous"
+        },
+        {
+            "word": "বোকাচোদা",
+            "romanization": "bokachoda",
+            "severity": 8,
+            "translation": "vulgar insult"
+        }
+    ],
+    "threats": [
+        {
+            "pattern": "তোমাকে মারবো",
+            "romanization": "tomake marbo",
+            "severity": 10,
+            "translation": "I will kill you"
+        },
+        {
+            "pattern": "মেরে ফেলব",
+            "romanization": "mere felbo",
+            "severity": 10,
+            "translation": "I will kill"
+        },
+        {
+            "pattern": "পিটিয়ে দেব",
+            "romanization": "pitiye debo",
+            "severity": 9,
+            "translation": "I will beat you"
+        },
+        {
+            "pattern": "ভেঙে দেব",
+            "romanization": "bhenge debo",
+            "severity": 9,
+            "translation": "I will break you"
+        },
+        {
+            "pattern": "শেষ করে দেব",
+            "romanization": "shesh kore debo",
+            "severity": 10,
+            "translation": "I will finish you"
+        },
+        {
+            "pattern": "দেখে নেব",
+            "romanization": "dekhe nebo",
+            "severity": 7,
+            "translation": "I'll see you (threat)"
+        },
+        {
+            "pattern": "ছাড়ব না",
+            "romanization": "chharbo na",
+            "severity": 8,
+            "translation": "won't spare you"
+        },
+        {
+            "pattern": "পস্তাবে",
+            "romanization": "postabe",
+            "severity": 7,
+            "translation": "you'll regret"
+        },
+        {
+            "pattern": "বদলা নেব",
+            "romanization": "bodla nebo",
+            "severity": 8,
+            "translation": "I'll take revenge"
+        },
+        {
+            "pattern": "ক্ষতি করব",
+            "romanization": "khoti korbo",
+            "severity": 8,
+            "translation": "I'll harm you"
+        },
+        {
+            "pattern": "মরে যা",
+            "romanization": "more ja",
+            "severity": 10,
+            "translation": "go die"
+        },
+        {
+            "pattern": "আত্মহত্যা কর",
+            "romanization": "atmohotya koro",
+            "severity": 10,
+            "translation": "commit suicide"
+        }
+    ],
+    "harassment": [
+        {
+            "pattern": "কেউ তোমাকে চায় না",
+            "romanization": "keu tomake chay na",
+            "severity": 7,
+            "translation": "nobody wants you"
+        },
+        {
+            "pattern": "কেউ পছন্দ করে না",
+            "romanization": "keu pochondo kore na",
+            "severity": 7,
+            "translation": "nobody likes you"
+        },
+        {
+            "pattern": "সবাই ঘৃণা করে",
+            "romanization": "sobai ghrina kore",
+            "severity": 8,
+            "translation": "everyone hates you"
+        },
+        {
+            "pattern": "তুমি কুৎসিত",
+            "romanization": "tumi kutsit",
+            "severity": 6,
+            "translation": "you are ugly"
+        },
+        {
+            "pattern": "মোটা",
+            "romanization": "mota",
+            "severity": 5,
+            "translation": "fat"
+        },
+        {
+            "pattern": "কালো",
+            "romanization": "kalo",
+            "severity": 7,
+            "translation": "black/dark (colorism)"
+        },
+        {
+            "pattern": "গরীব",
+            "romanization": "gorib",
+            "severity": 6,
+            "translation": "poor"
+        },
+        {
+            "pattern": "নিচু জাত",
+            "romanization": "nichu jat",
+            "severity": 10,
+            "translation": "lower caste"
+        },
+        {
+            "pattern": "অস্পৃশ্য",
+            "romanization": "osprishyo",
+            "severity": 10,
+            "translation": "untouchable"
+        },
+        {
+            "pattern": "তোমার কোন বন্ধু নেই",
+            "romanization": "tomar kono bondhu nei",
+            "severity": 7,
+            "translation": "you have no friends"
+        },
+        {
+            "pattern": "একা থাক",
+            "romanization": "eka thako",
+            "severity": 6,
+            "translation": "stay alone"
+        },
+        {
+            "pattern": "দূরে থাক",
+            "romanization": "dure thako",
+            "severity": 6,
+            "translation": "stay away"
+        },
+        {
+            "pattern": "ধর্ম পরিবর্তন",
+            "romanization": "dharmo poriborton",
+            "severity": 8,
+            "translation": "change religion (insult)"
+        },
+        {
+            "pattern": "হিন্দু",
+            "romanization": "hindu",
+            "severity": 7,
+            "translation": "Hindu (context-dependent)"
+        },
+        {
+            "pattern": "মুসলিম",
+            "romanization": "muslim",
+            "severity": 7,
+            "translation": "Muslim (context-dependent)"
+        },
+        {
+            "pattern": "লজ্জা নেই",
+            "romanization": "lojja nei",
+            "severity": 6,
+            "translation": "have no shame"
+        },
+        {
+            "pattern": "বেহায়া",
+            "romanization": "behaya",
+            "severity": 6,
+            "translation": "shameless"
+        },
+        {
+            "pattern": "চরিত্রহীন",
+            "romanization": "choritrohin",
+            "severity": 8,
+            "translation": "characterless"
+        }
+    ],
+    "cyberbullying": [
+        {
+            "pattern": "ছবি ছড়িয়ে দেব",
+            "romanization": "chobi chhoriye debo",
+            "severity": 9,
+            "translation": "I'll spread photos"
+        },
+        {
+            "pattern": "ভাইরাল করব",
+            "romanization": "viral korbo",
+            "severity": 9,
+            "translation": "I'll make it viral"
+        },
+        {
+            "pattern": "সবাইকে দেখাব",
+            "romanization": "sobaike dekhabo",
+            "severity": 8,
+            "translation": "I'll show everyone"
+        },
+        {
+            "pattern": "শেয়ার করব",
+            "romanization": "share korbo",
+            "severity": 8,
+            "translation": "I'll share it"
+        },
+        {
+            "pattern": "পোস্ট করব",
+            "romanization": "post korbo",
+            "severity": 8,
+            "translation": "I'll post it"
+        },
+        {
+            "pattern": "স্ক্রিনশট নিয়েছি",
+            "romanization": "screenshot niyechi",
+            "severity": 7,
+            "translation": "took screenshot"
+        },
+        {
+            "pattern": "প্রমাণ আছে",
+            "romanization": "proman ache",
+            "severity": 7,
+            "translation": "I have proof"
+        },
+        {
+            "pattern": "গুজব ছড়াব",
+            "romanization": "gujob chhorabo",
+            "severity": 8,
+            "translation": "I'll spread rumors"
+        },
+        {
+            "pattern": "বদনাম করব",
+            "romanization": "bodnam korbo",
+            "severity": 9,
+            "translation": "I'll defame you"
+        },
+        {
+            "pattern": "সবাইকে বলব",
+            "romanization": "sobaike bolbo",
+            "severity": 7,
+            "translation": "I'll tell everyone"
+        },
+        {
+            "pattern": "গোপন কথা ফাঁস",
+            "romanization": "gopon kotha faash",
+            "severity": 8,
+            "translation": "reveal secrets"
+        },
+        {
+            "pattern": "হ্যাক করব",
+            "romanization": "hack korbo",
+            "severity": 9,
+            "translation": "I'll hack"
+        },
+        {
+            "pattern": "ব্ল্যাকমেইল",
+            "romanization": "blackmail",
+            "severity": 10,
+            "translation": "blackmail"
+        }
+    ],
+    "exclusion": [
+        {
+            "pattern": "ডাকব না",
+            "romanization": "dakbo na",
+            "severity": 6,
+            "translation": "won't invite"
+        },
+        {
+            "pattern": "পার্টিতে আসবে না",
+            "romanization": "party te ashbe na",
+            "severity": 6,
+            "translation": "don't come to party"
+        },
+        {
+            "pattern": "গ্রুপ থেকে বের কর",
+            "romanization": "group theke ber koro",
+            "severity": 7,
+            "translation": "remove from group"
+        },
+        {
+            "pattern": "কথা বলব না",
+            "romanization": "kotha bolbo na",
+            "severity": 6,
+            "translation": "won't talk"
+        },
+        {
+            "pattern": "উপেক্ষা কর",
+            "romanization": "upekkha koro",
+            "severity": 7,
+            "translation": "ignore"
+        },
+        {
+            "pattern": "এড়িয়ে চল",
+            "romanization": "eriye cholo",
+            "severity": 6,
+            "translation": "avoid them"
+        },
+        {
+            "pattern": "আমাদের সাথে নয়",
+            "romanization": "amader sathe noy",
+            "severity": 6,
+            "translation": "not with us"
+        },
+        {
+            "pattern": "তোমাকে চাই না",
+            "romanization": "tomake chai na",
+            "severity": 6,
+            "translation": "don't want you"
+        },
+        {
+            "pattern": "অন্তর্ভুক্ত করব না",
+            "romanization": "antorbhukto korbo na",
+            "severity": 6,
+            "translation": "won't include"
+        },
+        {
+            "pattern": "আলাদা থাক",
+            "romanization": "alada thako",
+            "severity": 6,
+            "translation": "stay separate"
+        },
+        {
+            "pattern": "বন্ধু নই",
+            "romanization": "bondhu noi",
+            "severity": 6,
+            "translation": "not friends"
+        },
+        {
+            "pattern": "ব্লক করব",
+            "romanization": "block korbo",
+            "severity": 5,
+            "translation": "I'll block you"
+        }
+    ],
+    "culturalContext": {
+        "casteDiscrimination": {
+            "severity": 10,
+            "description": "Caste-based discrimination is illegal in Bangladesh and India",
+            "keywords": [
+                "জাত",
+                "nichu jat",
+                "অস্পৃশ্য"
+            ]
+        },
+        "religiousInsults": {
+            "severity": 9,
+            "description": "Religious insults are highly sensitive in Bangladesh and India",
+            "keywords": [
+                "ধর্ম",
+                "হিন্দু",
+                "মুসলিম",
+                "ধর্ম পরিবর্তন"
+            ]
+        },
+        "colorism": {
+            "severity": 7,
+            "description": "Skin color discrimination is prevalent",
+            "keywords": [
+                "কালো",
+                "ফর্সা"
+            ]
+        }
+    }
+}
